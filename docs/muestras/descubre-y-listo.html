@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muestras · descubre-y-listo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&family=Fira+Sans:ital,wght@0,600;0,800;0,900;1,800&family=Nunito:wght@700;900&family=Outfit:wght@700;900&display=swap">
+<style>
+:root {
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-6: 1.5rem;
+  --espacio-8: 2rem;
+  --espacio-12: 3rem;
+  --espacio-16: 4rem;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-ordenador: 64rem;
+  --breakpoint-grande: 128rem;
+  --letra-raiz-movil: 16px;
+  --letra-raiz-tablet: 16px;
+  --letra-raiz-ordenador: 17px;
+  --letra-raiz-grande: 21px;
+  --contenido-tablet: 48rem;
+  --contenido-ordenador: 72rem;
+  --contenido-grande: 96rem;
+  --radius: 0.75rem;
+  --texto-xs: 0.75rem;
+  --texto-sm: 0.875rem;
+  --texto-base: 1rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: 1.563rem;
+  --texto-2xl: 1.953rem;
+  --texto-3xl: 2.441rem;
+  --texto-4xl: 3.052rem;
+  --fuente-titulares: Fraunces, Georgia, serif;
+  --fuente-texto: Inter, system-ui, -apple-system, sans-serif;
+  --sombra: 0px 1px 2px 0px rgb(77 45 20 / 0.07), 0px 10px 28px 0px rgb(77 45 20 / 0.11);
+  --video-fuente-principal: "Fira Sans", sans-serif;
+  --video-fuente-redondeada: Nunito, sans-serif;
+  --video-fuente-redondeada-2: Outfit, sans-serif;
+  --video-fuente-marca: Fraunces, Georgia, serif;
+  --video-color-acento: #ffd27a;
+  --video-color-acento-calido: #f3c99c;
+  --video-color-oro: #e9b65c;
+  --video-color-cobre: #c4572e;
+  --video-color-tinta: #fbf6ef;
+  --video-color-fondo: #120e0b;
+  --video-color-tinta-pastilla: #2b1d14;
+  --video-color-velo: rgb(18 14 11 / 0.42);
+  --video-zona-segura-arriba: 0.14;
+  --video-zona-segura-abajo: 0.35;
+  --video-zona-segura-lados: 0.06;
+  --video-formato-vertical-ancho: 1080px;
+  --video-formato-vertical-alto: 1920px;
+  --video-formato-cuadrado-ancho: 1080px;
+  --video-formato-cuadrado-alto: 1080px;
+  --video-formato-retrato-ancho: 1080px;
+  --video-formato-retrato-alto: 1350px;
+  --background: #fbf6ef;
+  --foreground: #2b2420;
+  --card: #ffffff;
+  --card-foreground: #2b2420;
+  --primary: #b94e27;
+  --primary-fuerte: #9c3f1d;
+  --primary-foreground: #ffffff;
+  --secondary: #f3e7d6;
+  --secondary-foreground: #8a3a1b;
+  --muted: #f6eee2;
+  --muted-foreground: #6a5e56;
+  --accent: #5f7a61;
+  --accent-foreground: #ffffff;
+  --border: #e2d3bf;
+  --input: #d2bfa6;
+  --ring: #c4572e;
+  --crema: #fbf6ef;
+  --tinta: #2b2420;
+  --terracota: #b94e27;
+  --terracota-fuerte: #9c3f1d;
+  --cobre: #c4572e;
+  --salvia: #5f7a61;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #ece4d8; color: var(--foreground); font: 400 1.0625rem/1.6 var(--fuente-texto); padding: 32px 16px; }
+.hoja { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+.panel { background: var(--background); border-radius: 16px; padding: clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 20px; }
+h1, h2, h3 { font-family: var(--fuente-titulares); font-weight: 600; line-height: 1.12; letter-spacing: -.01em; margin: 0; }
+.rotulo { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-foreground); font-weight: 600; margin: 0; }
+.tenue { color: var(--muted-foreground); margin: 0; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; }
+.color { display: flex; flex-direction: column; gap: 4px; }
+.pastilla { height: 60px; border-radius: var(--radius); border: 1px solid var(--border); }
+.nombre { font-size: 13px; font-weight: 600; margin: 0; }
+.valor { font-size: 11px; color: var(--muted-foreground); margin: 0; font-family: ui-monospace, monospace; }
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.par { display: inline-block; padding: 2px 10px; border-radius: 6px; font-weight: 700; border: 1px solid var(--border); }
+.ok { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.mal { color: #a12a1a; font-weight: 600; white-space: nowrap; }
+code { font-size: 12px; }
+.tipos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.tipo p { margin: 0; }
+.fila { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+/* Piezas copiadas de descubreylisto/web/public_html/assets/estilo.css */
+.boton { display: inline-flex; justify-content: center; align-items: center; gap: .5rem; padding: 1rem 1.4rem; border: 0; border-radius: .6rem; background: var(--primary); color: var(--primary-foreground); font: 700 1.1rem var(--fuente-texto); cursor: pointer; }
+.boton:hover, .boton.encima { background: var(--primary-fuerte); }
+.boton.secundario { background: transparent; color: var(--primary-fuerte); border: 2px solid var(--primary); }
+.etiqueta { display: inline-block; background: var(--secondary); color: var(--secondary-foreground); font-weight: 600; font-size: var(--texto-xs); letter-spacing: .05em; text-transform: uppercase; padding: .4rem .8rem; border-radius: 999px; }
+.tarjeta { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--sombra); padding: var(--espacio-6); max-width: 340px; }
+.tarjeta h3 { margin: .8rem 0 .3rem; font-size: var(--texto-lg); }
+.tarjeta p { margin: 0; color: var(--muted-foreground); }
+.insignia { display: inline-flex; align-items: center; justify-content: center; width: 3.25rem; height: 3.25rem; border-radius: var(--radius); background: var(--secondary); color: var(--primary); font-size: 1.6rem; }
+/* Fotograma 9:16 a escala 1/3 (1080 × 1920 → 360 × 640) */
+.marco { position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; flex: none;
+  background: radial-gradient(circle at 60% 55%, rgba(255,190,110,.55), transparent 38%), linear-gradient(160deg, #3a2618, #120e0b 70%); }
+.marco .zona-fuera { position: absolute; left: 0; right: 0; background: repeating-linear-gradient(45deg, rgba(255,255,255,.10) 0 8px, transparent 8px 16px); border: 0 dashed rgba(255,210,122,.9); }
+.marco .arriba { top: 0; height: 14.000000000000002%; border-bottom-width: 2px; }
+.marco .abajo { bottom: 0; height: 35%; border-top-width: 2px; }
+.marco .lado { position: absolute; top: 14.000000000000002%; bottom: 35%; width: 6%; background: rgba(255,255,255,.08); }
+.marco .izq { left: 0; } .marco .der { right: 0; }
+.marco .aviso { position: absolute; left: 10px; font: 600 10px/1.2 var(--fuente-texto); color: #ffd27a; letter-spacing: .06em; text-transform: uppercase; }
+.marco .pildora { position: absolute; left: 6%; top: calc(14.000000000000002% + 8px); font: 600 12px/1 var(--video-fuente-marca); color: #fbf6ef; background: rgb(18 14 11 / 0.42); padding: 6px 10px; border-radius: 999px; }
+.marco .titulo { position: absolute; left: 6%; right: 6%; top: 30%; font: 800 38px/1.02 var(--video-fuente-principal); color: #fbf6ef; letter-spacing: -.015em; text-shadow: 0 2px 12px rgba(0,0,0,.45); margin: 0; }
+.marco .titulo .ac { color: #ffd27a; font-style: italic; }
+.marco .chip { position: absolute; left: 6%; top: 52%; display: inline-flex; align-items: center; gap: 10px; background: rgba(251,246,239,.94); color: #2b1d14; padding: 8px 14px; border-radius: 12px; font: 900 22px/1 var(--video-fuente-principal); }
+.marco .chip small { font: 600 11px/1.15 var(--video-fuente-principal); }
+.formatos { display: flex; gap: 20px; align-items: flex-end; flex-wrap: wrap; }
+.formato { border: 2px solid var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--primary-fuerte); background: var(--card); text-align: center; font-size: 13px; line-height: 1.3; }
+ol.guion { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 10px; }
+ol.guion b { font-family: var(--fuente-titulares); }
+ul.reglas { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+</style>
+</head>
+<body>
+<main class="hoja">
+  <section class="panel">
+    <p class="rotulo">Sistemas de diseño · tema · v0.4.0</p>
+    <h1 style="font-size: clamp(2.1rem, 5.4vw, var(--texto-4xl))">descubre-y-listo</h1>
+    <p class="tenue">Cálido y artesanal: crema, terracota y verde salvia. Web con Fraunces e Inter; creatividades con Fira Sans y acento #ffd27a. Solo modo claro. Generado desde los tokens del repo sistemas-diseno.</p>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Colores de la web</h2>
+    <div class="rejilla"><div class="color"><div class="pastilla" style="background:#fbf6ef"></div><p class="nombre">background</p><p class="valor">#fbf6ef</p></div><div class="color"><div class="pastilla" style="background:#2b2420"></div><p class="nombre">foreground</p><p class="valor">#2b2420</p></div><div class="color"><div class="pastilla" style="background:#ffffff"></div><p class="nombre">card</p><p class="valor">#ffffff</p></div><div class="color"><div class="pastilla" style="background:#2b2420"></div><p class="nombre">card-foreground</p><p class="valor">#2b2420</p></div><div class="color"><div class="pastilla" style="background:#b94e27"></div><p class="nombre">primary</p><p class="valor">#b94e27</p></div><div class="color"><div class="pastilla" style="background:#9c3f1d"></div><p class="nombre">primary-fuerte</p><p class="valor">#9c3f1d</p></div><div class="color"><div class="pastilla" style="background:#ffffff"></div><p class="nombre">primary-foreground</p><p class="valor">#ffffff</p></div><div class="color"><div class="pastilla" style="background:#f3e7d6"></div><p class="nombre">secondary</p><p class="valor">#f3e7d6</p></div><div class="color"><div class="pastilla" style="background:#8a3a1b"></div><p class="nombre">secondary-foreground</p><p class="valor">#8a3a1b</p></div><div class="color"><div class="pastilla" style="background:#f6eee2"></div><p class="nombre">muted</p><p class="valor">#f6eee2</p></div><div class="color"><div class="pastilla" style="background:#6a5e56"></div><p class="nombre">muted-foreground</p><p class="valor">#6a5e56</p></div><div class="color"><div class="pastilla" style="background:#5f7a61"></div><p class="nombre">accent</p><p class="valor">#5f7a61</p></div><div class="color"><div class="pastilla" style="background:#ffffff"></div><p class="nombre">accent-foreground</p><p class="valor">#ffffff</p></div><div class="color"><div class="pastilla" style="background:#e2d3bf"></div><p class="nombre">border</p><p class="valor">#e2d3bf</p></div><div class="color"><div class="pastilla" style="background:#d2bfa6"></div><p class="nombre">input</p><p class="valor">#d2bfa6</p></div><div class="color"><div class="pastilla" style="background:#c4572e"></div><p class="nombre">ring</p><p class="valor">#c4572e</p></div><div class="color"><div class="pastilla" style="background:#fbf6ef"></div><p class="nombre">crema</p><p class="valor">#fbf6ef</p></div><div class="color"><div class="pastilla" style="background:#2b2420"></div><p class="nombre">tinta</p><p class="valor">#2b2420</p></div><div class="color"><div class="pastilla" style="background:#b94e27"></div><p class="nombre">terracota</p><p class="valor">#b94e27</p></div><div class="color"><div class="pastilla" style="background:#9c3f1d"></div><p class="nombre">terracota-fuerte</p><p class="valor">#9c3f1d</p></div><div class="color"><div class="pastilla" style="background:#c4572e"></div><p class="nombre">cobre</p><p class="valor">#c4572e</p></div><div class="color"><div class="pastilla" style="background:#5f7a61"></div><p class="nombre">salvia</p><p class="valor">#5f7a61</p></div></div>
+    <div class="tabla"><table><tr><th>Par</th><th>Colores</th><th>Contraste</th></tr>
+<tr><td>Texto sobre fondo</td><td><span class="par" style="color:var(--foreground);background:var(--background)">Aa</span> <code>--foreground</code> / <code>--background</code></td><td class="ok">14,19:1 AA</td></tr>
+<tr><td>Texto tenue sobre fondo</td><td><span class="par" style="color:var(--muted-foreground);background:var(--background)">Aa</span> <code>--muted-foreground</code> / <code>--background</code></td><td class="ok">5,83:1 AA</td></tr>
+<tr><td>Texto tenue sobre tarjeta</td><td><span class="par" style="color:var(--muted-foreground);background:var(--card)">Aa</span> <code>--muted-foreground</code> / <code>--card</code></td><td class="ok">6,27:1 AA</td></tr>
+<tr><td>Botón principal</td><td><span class="par" style="color:var(--primary-foreground);background:var(--primary)">Aa</span> <code>--primary-foreground</code> / <code>--primary</code></td><td class="ok">5,02:1 AA</td></tr>
+<tr><td>Botón al pasar el ratón</td><td><span class="par" style="color:var(--primary-foreground);background:var(--primary-fuerte)">Aa</span> <code>--primary-foreground</code> / <code>--primary-fuerte</code></td><td class="ok">6,68:1 AA</td></tr>
+<tr><td>Etiqueta</td><td><span class="par" style="color:var(--secondary-foreground);background:var(--secondary)">Aa</span> <code>--secondary-foreground</code> / <code>--secondary</code></td><td class="ok">6,37:1 AA</td></tr>
+<tr><td>Enlace sobre fondo</td><td><span class="par" style="color:var(--primary-fuerte);background:var(--background)">Aa</span> <code>--primary-fuerte</code> / <code>--background</code></td><td class="ok">6,22:1 AA</td></tr>
+<tr><td>Acento salvia</td><td><span class="par" style="color:var(--accent-foreground);background:var(--accent)">Aa</span> <code>--accent-foreground</code> / <code>--accent</code></td><td class="ok">4,73:1 AA</td></tr>
+    </table></div>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Colores de vídeo</h2>
+    <div class="rejilla"><div class="color"><div class="pastilla" style="background:#ffd27a"></div><p class="nombre">acento</p><p class="valor">#ffd27a</p></div><div class="color"><div class="pastilla" style="background:#f3c99c"></div><p class="nombre">acento-calido</p><p class="valor">#f3c99c</p></div><div class="color"><div class="pastilla" style="background:#e9b65c"></div><p class="nombre">oro</p><p class="valor">#e9b65c</p></div><div class="color"><div class="pastilla" style="background:#c4572e"></div><p class="nombre">cobre</p><p class="valor">#c4572e</p></div><div class="color"><div class="pastilla" style="background:#fbf6ef"></div><p class="nombre">tinta</p><p class="valor">#fbf6ef</p></div><div class="color"><div class="pastilla" style="background:#120e0b"></div><p class="nombre">fondo</p><p class="valor">#120e0b</p></div><div class="color"><div class="pastilla" style="background:#2b1d14"></div><p class="nombre">tinta-pastilla</p><p class="valor">#2b1d14</p></div><div class="color"><div class="pastilla" style="background:rgb(18 14 11 / 0.42)"></div><p class="nombre">velo</p><p class="valor">rgb(18 14 11 / 0.42)</p></div></div>
+    <div class="tabla"><table><tr><th>Par</th><th>Colores</th><th>Contraste</th></tr>
+<tr><td>Texto crema sobre fondo de vídeo</td><td><span class="par" style="color:#fbf6ef;background:#120e0b">Aa</span> <code>#fbf6ef</code> / <code>#120e0b</code></td><td class="ok">17,86:1 AA</td></tr>
+<tr><td>Acento sobre fondo de vídeo</td><td><span class="par" style="color:#ffd27a;background:#120e0b">Aa</span> <code>#ffd27a</code> / <code>#120e0b</code></td><td class="ok">13,49:1 AA</td></tr>
+<tr><td>Texto de la píldora crema</td><td><span class="par" style="color:#2b1d14;background:#fbf6ef">Aa</span> <code>#2b1d14</code> / <code>#fbf6ef</code></td><td class="ok">15,16:1 AA</td></tr>
+    </table></div>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Tipografías</h2>
+    <div class="tipos">
+      <div class="tipo"><p class="rotulo">Web · titulares</p><p style="font: 600 40px/1.1 var(--fuente-titulares)">Fraunces</p><p class="valor">Fraunces, Georgia, serif</p></div>
+      <div class="tipo"><p class="rotulo">Web · texto</p><p style="font: 400 30px/1.2 var(--fuente-texto)">Inter</p><p class="valor">Inter, system-ui, -apple-system, sans-serif</p></div>
+      <div class="tipo"><p class="rotulo">Vídeo · principal</p><p style="font: 800 34px/1.1 var(--video-fuente-principal)">Fira Sans <span style="color: var(--video-color-cobre)">Guía gratis</span></p><p class="valor">"Fira Sans", sans-serif</p></div>
+      <div class="tipo"><p class="rotulo">Vídeo · alternativa redondeada</p><p style="font: 900 30px/1.1 var(--video-fuente-redondeada)">Nunito</p><p style="font: 900 30px/1.1 var(--video-fuente-redondeada-2)">Outfit</p><p class="valor">Nunito, sans-serif · Outfit, sans-serif</p></div>
+    </div>
+    <div><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-4xl)"><span class="valor" style="display: inline-block; width: 130px">texto-4xl · 3.052rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-3xl)"><span class="valor" style="display: inline-block; width: 130px">texto-3xl · 2.441rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-2xl)"><span class="valor" style="display: inline-block; width: 130px">texto-2xl · 1.953rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-xl)"><span class="valor" style="display: inline-block; width: 130px">texto-xl · 1.563rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-lg)"><span class="valor" style="display: inline-block; width: 130px">texto-lg · 1.25rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-base)"><span class="valor" style="display: inline-block; width: 130px">texto-base · 1rem</span>Velas hechas por ti</p><p style="margin: 4px 0; font-family: var(--fuente-titulares); font-size: var(--texto-sm)"><span class="valor" style="display: inline-block; width: 130px">texto-sm · 0.875rem</span>Velas hechas por ti</p></div>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Piezas de la web</h2>
+    <div class="fila">
+      <button class="boton">Quiero la guía gratis</button>
+      <button class="boton encima">Al pasar el ratón</button>
+      <button class="boton secundario">Ver los modelos</button>
+      <span class="etiqueta">Guía gratis</span>
+    </div>
+    <div class="fila">
+      <div class="tarjeta"><span class="insignia">✦</span><h3>Cinco modelos paso a paso</h3><p>Con tarros que ya tienes en casa y materiales sencillos.</p></div>
+      <div class="tarjeta"><span class="insignia" style="background: #e6eee6; color: var(--accent)">✓</span><h3>Si algo sale mal</h3><p>Una tabla con cada problema y su solución.</p></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Creatividades · fotograma 9:16 y zona segura</h2>
+    <div class="fila">
+      <div class="marco" role="img" aria-label="Fotograma 9:16 de ejemplo con la zona segura marcada">
+        <div class="zona-fuera arriba"></div><div class="zona-fuera abajo"></div><div class="lado izq"></div><div class="lado der"></div>
+        <span class="aviso" style="top: 8px">Fuera: 14 % arriba</span>
+        <span class="aviso" style="bottom: 8px">Fuera: 35 % abajo (textos y botones de la app)</span>
+        <span class="pildora">Descubre y Listo</span>
+        <p class="titulo">¿Nunca has hecho <span class="ac">una vela?</span></p>
+        <span class="chip">5 modelos <small>fáciles<br>paso a paso</small></span>
+      </div>
+      <div style="flex: 1; min-width: 260px; display: flex; flex-direction: column; gap: 14px">
+        <p class="tenue">Escala 1/3 de un fotograma de 1080 × 1920. Lo rayado es lo que tapan Reels, Stories y TikTok: 14 % arriba, 35 % abajo y 6 % a cada lado. Ningún texto importante fuera de la zona limpia.</p>
+        <p class="rotulo">Formatos</p>
+        <div class="formatos"><div class="formato" style="width: 90px; height: 160px">9:16<br>1080 × 1920</div><div class="formato" style="width: 90px; height: 90px">1:1<br>1080 × 1080</div><div class="formato" style="width: 90px; height: 112.5px">4:5<br>1080 × 1350</div></div>
+        <p class="tenue" style="font-size: 14px">9:16 para Reels y Stories; 1:1 y 4:5 para el feed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="rotulo">Plantilla de guion · 15-20 s, 5 planos</h2>
+    <ol class="guion"><li><b>Gancho.</b> Un problema concreto que la persona ya tiene hoy, con sus palabras. Pregunta o frase en primera persona; no una promesa. <span class="tenue">Ejemplo: «¿No sabes qué regalar esta Navidad?»</span></li><li><b>Problema.</b> Una escena que lo agrave un poco y haga decir «sí, me pasa». <span class="tenue">Ejemplo: «Todos los años igual: última hora y lo de siempre.»</span></li><li><b>Giro.</b> Aparece el producto como solución, con la escena de después. <span class="tenue">Ejemplo: «Con unas velas hechas por ti tienes un regalo bonito para cada uno.»</span></li><li><b>Puente + oferta.</b> Primero la duda de quien nunca lo ha hecho; después la guía gratis como respuesta a esa duda. <span class="tenue">Ejemplo: «¿Nunca has hecho una? Por eso preparamos una guía gratis: cinco modelos, paso a paso.»</span></li><li><b>Llamada a la acción.</b> Una sola: descargar la guía gratis en la web. <span class="tenue">Ejemplo: «Descárgala gratis en descubre y listo punto com.»</span></li></ol>
+    <p class="rotulo">Reglas</p>
+    <ul class="reglas"><li>El producto («vela») sale antes que la palabra «guía».</li><li>El plano 4 siempre lleva un conector que lo ate a lo anterior: «Por eso…», «Para que te salga a la primera…», «¿Nunca has hecho una? No importa…», «Si no sabes por dónde empezar…», «Todo eso está en…». Nunca empezar con «La guía trae…».</li><li>La oferta contesta al gancho: gancho de tiempo → pasos y tiempos apuntados; de miedo → tabla de problemas y soluciones; de regalo → cinco modelos para elegir. Si se puede cambiar la oferta de un vídeo por la de otro sin que se note, está mal.</li><li>Prueba de la lectura seguida: si entre el plano 3 y el 4 hace falta un «bueno, pues», falta el puente.</li><li>Variar el molde, no solo el destinatario: cambiar «abuela» por «cuñada» no es un ángulo nuevo.</li><li>Español neutro y de tú, la marca en plural, nada de dinero (tampoco «barato» ni «económico»), sin el curso y una sola llamada a la acción.</li></ul>
+    <p class="tenue" style="font-size: 14px">El gancho va en el titular, la oferta en el botón y la historia en el texto principal o en las tarjetas del medio. Los dos mejores de la prueba de velas (orden de Jorge, 15/11/2026): v6e-08-que-vas-a-regalar-v2 y v6e-58-tu-papa-v2, con Fira Sans y el puente «¿Nunca has hecho una?» / «Una vela hecha por ti» → «Guía gratis · 5 modelos».</p>
+  </section>
+</main>
+</body>
+</html>

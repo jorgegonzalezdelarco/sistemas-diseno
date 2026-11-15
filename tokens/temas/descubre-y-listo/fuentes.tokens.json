@@ -1,0 +1,91 @@
+{
+  "fuente": {
+    "$type": "fontFamily",
+    "$description": "Web: Fraunces (serifa cálida) en títulos e Inter en el texto, de Google Fonts.",
+    "titulares": {
+      "$value": [
+        "Fraunces",
+        "Georgia",
+        "serif"
+      ]
+    },
+    "texto": {
+      "$value": [
+        "Inter",
+        "system-ui",
+        "-apple-system",
+        "sans-serif"
+      ]
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "$description": "Descubre y Listo redondea algo más que la base (0,75 rem en lugar de 0,625).",
+    "$value": {
+      "value": 0.75,
+      "unit": "rem"
+    }
+  },
+  "sombra": {
+    "$type": "shadow",
+    "$description": "Sombra cálida y suave de tarjetas y formularios.",
+    "$value": [
+      {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.302,
+            0.1765,
+            0.0784
+          ],
+          "hex": "#4d2d14",
+          "alpha": 0.07
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 1,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 2,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      {
+        "color": {
+          "colorSpace": "srgb",
+          "components": [
+            0.302,
+            0.1765,
+            0.0784
+          ],
+          "hex": "#4d2d14",
+          "alpha": 0.11
+        },
+        "offsetX": {
+          "value": 0,
+          "unit": "px"
+        },
+        "offsetY": {
+          "value": 10,
+          "unit": "px"
+        },
+        "blur": {
+          "value": 28,
+          "unit": "px"
+        },
+        "spread": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    ]
+  }
+}

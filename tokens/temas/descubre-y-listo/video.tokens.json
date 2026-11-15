@@ -1,0 +1,195 @@
+{
+  "video": {
+    "$description": "Creatividades (imágenes y vídeos de anuncios y orgánicos). Decisión de Jorge del 15/11/2026, tras ver con sonido los v2 de la prueba de velas: Fira Sans con acento #ffd27a es la referencia.",
+    "fuente": {
+      "$type": "fontFamily",
+      "principal": {
+        "$value": [
+          "Fira Sans",
+          "sans-serif"
+        ],
+        "$description": "Tipografía de vídeo favorita de Jorge: titulares, karaoke, chips y botón."
+      },
+      "redondeada": {
+        "$value": [
+          "Nunito",
+          "sans-serif"
+        ],
+        "$description": "Alternativa redondeada (3.º puesto en la prueba de velas)."
+      },
+      "redondeada-2": {
+        "$value": [
+          "Outfit",
+          "sans-serif"
+        ],
+        "$description": "Segunda alternativa redondeada (4.º puesto)."
+      },
+      "marca": {
+        "$value": [
+          "Fraunces",
+          "Georgia",
+          "serif"
+        ],
+        "$description": "Para la píldora «Descubre y Listo» y portadas, a juego con la web."
+      }
+    },
+    "color": {
+      "$type": "color",
+      "acento": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.8235,
+            0.4784
+          ],
+          "hex": "#ffd27a"
+        },
+        "$description": "Acento de vídeo: palabras destacadas (*palabra) y karaoke."
+      },
+      "acento-calido": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9529,
+            0.7882,
+            0.6118
+          ],
+          "hex": "#f3c99c"
+        },
+        "$description": "Acento anterior de la fábrica; alternativa más suave."
+      },
+      "oro": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9137,
+            0.7137,
+            0.3608
+          ],
+          "hex": "#e9b65c"
+        }
+      },
+      "cobre": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7686,
+            0.3412,
+            0.1804
+          ],
+          "hex": "#c4572e"
+        },
+        "$description": "Rótulos y etiquetas sobre fondo claro."
+      },
+      "tinta": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9843,
+            0.9647,
+            0.9373
+          ],
+          "hex": "#fbf6ef"
+        },
+        "$description": "Texto sobre el vídeo (crema)."
+      },
+      "fondo": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0706,
+            0.0549,
+            0.0431
+          ],
+          "hex": "#120e0b"
+        },
+        "$description": "Fondo de seguridad detrás de los clips."
+      },
+      "tinta-pastilla": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1686,
+            0.1137,
+            0.0784
+          ],
+          "hex": "#2b1d14"
+        },
+        "$description": "Texto sobre la píldora y el botón crema."
+      },
+      "velo": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0706,
+            0.0549,
+            0.0431
+          ],
+          "hex": "#120e0b",
+          "alpha": 0.42
+        },
+        "$description": "Fondo translúcido de la píldora de marca."
+      }
+    },
+    "zona-segura": {
+      "$type": "number",
+      "$description": "Márgenes de Reels, Stories y TikTok en fracción del alto (arriba, abajo) y del ancho (lados). Ningún texto importante fuera.",
+      "arriba": {
+        "$value": 0.14
+      },
+      "abajo": {
+        "$value": 0.35
+      },
+      "lados": {
+        "$value": 0.06
+      }
+    },
+    "formato": {
+      "$type": "dimension",
+      "$description": "Formatos de Meta: 9:16 para Reels y Stories, 1:1 y 4:5 para el feed.",
+      "vertical": {
+        "ancho": {
+          "$value": {
+            "value": 1080,
+            "unit": "px"
+          }
+        },
+        "alto": {
+          "$value": {
+            "value": 1920,
+            "unit": "px"
+          }
+        }
+      },
+      "cuadrado": {
+        "ancho": {
+          "$value": {
+            "value": 1080,
+            "unit": "px"
+          }
+        },
+        "alto": {
+          "$value": {
+            "value": 1080,
+            "unit": "px"
+          }
+        }
+      },
+      "retrato": {
+        "ancho": {
+          "$value": {
+            "value": 1080,
+            "unit": "px"
+          }
+        },
+        "alto": {
+          "$value": {
+            "value": 1350,
+            "unit": "px"
+          }
+        }
+      }
+    }
+  }
+}

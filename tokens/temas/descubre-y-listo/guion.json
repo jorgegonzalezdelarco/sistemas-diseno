@@ -1,0 +1,46 @@
+{
+  "$description": "Plantilla de guion de Descubre y Listo para vídeos (5 planos, 15-20 s). Sale de docs/descubreylisto/prueba-velas/prueba-velas.md de monetizacion-con-ia (15/11/2026). No es un token: la build la copia a build/descubre-y-listo-video.json.",
+  "duracion": "15-20 s, 5 planos",
+  "planos": [
+    {
+      "n": 1,
+      "parte": "Gancho",
+      "que": "Un problema concreto que la persona ya tiene hoy, con sus palabras. Pregunta o frase en primera persona; no una promesa.",
+      "ejemplo": "¿No sabes qué regalar esta Navidad?"
+    },
+    {
+      "n": 2,
+      "parte": "Problema",
+      "que": "Una escena que lo agrave un poco y haga decir «sí, me pasa».",
+      "ejemplo": "Todos los años igual: última hora y lo de siempre."
+    },
+    {
+      "n": 3,
+      "parte": "Giro",
+      "que": "Aparece el producto como solución, con la escena de después.",
+      "ejemplo": "Con unas velas hechas por ti tienes un regalo bonito para cada uno."
+    },
+    {
+      "n": 4,
+      "parte": "Puente + oferta",
+      "que": "Primero la duda de quien nunca lo ha hecho; después la guía gratis como respuesta a esa duda.",
+      "ejemplo": "¿Nunca has hecho una? Por eso preparamos una guía gratis: cinco modelos, paso a paso."
+    },
+    {
+      "n": 5,
+      "parte": "Llamada a la acción",
+      "que": "Una sola: descargar la guía gratis en la web.",
+      "ejemplo": "Descárgala gratis en descubre y listo punto com."
+    }
+  ],
+  "reglas": [
+    "El producto («vela») sale antes que la palabra «guía».",
+    "El plano 4 siempre lleva un conector que lo ate a lo anterior: «Por eso…», «Para que te salga a la primera…», «¿Nunca has hecho una? No importa…», «Si no sabes por dónde empezar…», «Todo eso está en…». Nunca empezar con «La guía trae…».",
+    "La oferta contesta al gancho: gancho de tiempo → pasos y tiempos apuntados; de miedo → tabla de problemas y soluciones; de regalo → cinco modelos para elegir. Si se puede cambiar la oferta de un vídeo por la de otro sin que se note, está mal.",
+    "Prueba de la lectura seguida: si entre el plano 3 y el 4 hace falta un «bueno, pues», falta el puente.",
+    "Variar el molde, no solo el destinatario: cambiar «abuela» por «cuñada» no es un ángulo nuevo.",
+    "Español neutro y de tú, la marca en plural, nada de dinero (tampoco «barato» ni «económico»), sin el curso y una sola llamada a la acción."
+  ],
+  "imagenes_y_carruseles": "El gancho va en el titular, la oferta en el botón y la historia en el texto principal o en las tarjetas del medio.",
+  "referencia": "Los dos mejores de la prueba de velas (orden de Jorge, 15/11/2026): v6e-08-que-vas-a-regalar-v2 y v6e-58-tu-papa-v2, con Fira Sans y el puente «¿Nunca has hecho una?» / «Una vela hecha por ti» → «Guía gratis · 5 modelos»."
+}

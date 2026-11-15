@@ -15,7 +15,7 @@ Los colores usan los nombres de [shadcn/ui](https://ui.shadcn.com/) (`--primary`
 Instalación desde GitHub, con una versión fija:
 
 ```bash
-pnpm add github:jorgegonzalezdelarco/sistemas-diseno#v0.2.0
+pnpm add github:jorgegonzalezdelarco/sistemas-diseno#v0.4.0
 ```
 
-Temas: `vida-de-jorge` y `finanzas`. Propuestas para elegir: `docs/propuestas/` (diez direcciones) y `docs/derivados/` (tres mezclas por proyecto), que se generan con `npm run propuestas` y `npm run derivados`. Monetización con IA tendrá uno por marca cuando las haya.
+Temas: `vida-de-jorge`, `finanzas` y `descubre-y-listo` (marca de Monetización con IA, solo modo claro; además de `build/descubre-y-listo.css` saca `build/descubre-y-listo-video.json` con el estilo de vídeos e imágenes: Fira Sans, acentos, zona segura de Reels, formatos y plantilla de guion; muestra en `docs/muestras/descubre-y-listo.html`). Propuestas para elegir: `docs/propuestas/` (diez direcciones) y `docs/derivados/` (tres mezclas por proyecto), que se generan con `npm run propuestas` y `npm run derivados`. Monetización con IA tiene un tema por marca.

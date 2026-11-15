@@ -1,0 +1,198 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Descubre y Listo, «cálido y artesanal»: crema, terracota y verde salvia. Sacado tal cual de descubreylisto/web/public_html/assets/estilo.css (15/11/2026). Solo modo claro: las landings van a juego con los anuncios. Nombres de shadcn y, al final, los propios de la marca.",
+    "background": {
+      "$value": "{color.crema}"
+    },
+    "foreground": {
+      "$value": "{color.tinta}"
+    },
+    "card": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      }
+    },
+    "card-foreground": {
+      "$value": "{color.tinta}"
+    },
+    "primary": {
+      "$value": "{color.terracota}"
+    },
+    "primary-fuerte": {
+      "$value": "{color.terracota-fuerte}",
+      "$description": "Terracota oscura: enlaces y botón al pasar el ratón."
+    },
+    "primary-foreground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      }
+    },
+    "secondary": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9529,
+          0.9059,
+          0.8392
+        ],
+        "hex": "#f3e7d6"
+      }
+    },
+    "secondary-foreground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5412,
+          0.2275,
+          0.1059
+        ],
+        "hex": "#8a3a1b"
+      }
+    },
+    "muted": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9647,
+          0.9333,
+          0.8863
+        ],
+        "hex": "#f6eee2"
+      }
+    },
+    "muted-foreground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4157,
+          0.3686,
+          0.3373
+        ],
+        "hex": "#6a5e56"
+      }
+    },
+    "accent": {
+      "$value": "{color.salvia}"
+    },
+    "accent-foreground": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          1,
+          1
+        ],
+        "hex": "#ffffff"
+      }
+    },
+    "border": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8863,
+          0.8275,
+          0.749
+        ],
+        "hex": "#e2d3bf"
+      }
+    },
+    "input": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8235,
+          0.749,
+          0.651
+        ],
+        "hex": "#d2bfa6"
+      }
+    },
+    "ring": {
+      "$value": "{color.cobre}"
+    },
+    "crema": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9843,
+          0.9647,
+          0.9373
+        ],
+        "hex": "#fbf6ef"
+      },
+      "$description": "Fondo de la web y texto claro de los vídeos."
+    },
+    "tinta": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1686,
+          0.1412,
+          0.1255
+        ],
+        "hex": "#2b2420"
+      },
+      "$description": "Texto principal: marrón casi negro."
+    },
+    "terracota": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7255,
+          0.3059,
+          0.1529
+        ],
+        "hex": "#b94e27"
+      },
+      "$description": "Color principal: botones y llamadas a la acción."
+    },
+    "terracota-fuerte": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6118,
+          0.2471,
+          0.1137
+        ],
+        "hex": "#9c3f1d"
+      }
+    },
+    "cobre": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7686,
+          0.3412,
+          0.1804
+        ],
+        "hex": "#c4572e"
+      },
+      "$description": "Fondo del logo y anillo de foco."
+    },
+    "salvia": {
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3725,
+          0.4784,
+          0.3804
+        ],
+        "hex": "#5f7a61"
+      },
+      "$description": "Verde salvia: acento secundario, iconos de confianza."
+    }
+  }
+}

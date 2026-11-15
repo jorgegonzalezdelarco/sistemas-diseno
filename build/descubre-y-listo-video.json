@@ -1,0 +1,125 @@
+{
+  "$description": "Estilo de creatividades del tema descubre-y-listo. Generado por scripts/construir.mjs desde tokens/: no editar a mano.",
+  "tema": "descubre-y-listo",
+  "version": "0.4.0",
+  "estilo": {
+    "display": "\"Fira Sans\", sans-serif",
+    "texto": "\"Fira Sans\", sans-serif",
+    "acento": "#ffd27a"
+  },
+  "alternativas": {
+    "redondeada": {
+      "display": "Nunito, sans-serif",
+      "texto": "Nunito, sans-serif"
+    },
+    "redondeada-2": {
+      "display": "Outfit, sans-serif",
+      "texto": "Outfit, sans-serif"
+    }
+  },
+  "fuentes": {
+    "principal": "\"Fira Sans\", sans-serif",
+    "redondeada": "Nunito, sans-serif",
+    "redondeada-2": "Outfit, sans-serif",
+    "marca": "Fraunces, Georgia, serif"
+  },
+  "colores": {
+    "acento": "#ffd27a",
+    "acento-calido": "#f3c99c",
+    "oro": "#e9b65c",
+    "cobre": "#c4572e",
+    "tinta": "#fbf6ef",
+    "fondo": "#120e0b",
+    "tinta-pastilla": "#2b1d14",
+    "velo": "rgb(18 14 11 / 0.42)"
+  },
+  "web": {
+    "background": "#fbf6ef",
+    "foreground": "#2b2420",
+    "card": "#ffffff",
+    "card-foreground": "#2b2420",
+    "primary": "#b94e27",
+    "primary-fuerte": "#9c3f1d",
+    "primary-foreground": "#ffffff",
+    "secondary": "#f3e7d6",
+    "secondary-foreground": "#8a3a1b",
+    "muted": "#f6eee2",
+    "muted-foreground": "#6a5e56",
+    "accent": "#5f7a61",
+    "accent-foreground": "#ffffff",
+    "border": "#e2d3bf",
+    "input": "#d2bfa6",
+    "ring": "#c4572e",
+    "crema": "#fbf6ef",
+    "tinta": "#2b2420",
+    "terracota": "#b94e27",
+    "terracota-fuerte": "#9c3f1d",
+    "cobre": "#c4572e",
+    "salvia": "#5f7a61"
+  },
+  "zona_segura": {
+    "arriba": 0.14,
+    "abajo": 0.35,
+    "lados": 0.06
+  },
+  "formatos": {
+    "9:16": {
+      "ancho": 1080,
+      "alto": 1920
+    },
+    "1:1": {
+      "ancho": 1080,
+      "alto": 1080
+    },
+    "4:5": {
+      "ancho": 1080,
+      "alto": 1350
+    }
+  },
+  "guion": {
+    "$description": "Plantilla de guion de Descubre y Listo para vídeos (5 planos, 15-20 s). Sale de docs/descubreylisto/prueba-velas/prueba-velas.md de monetizacion-con-ia (15/11/2026). No es un token: la build la copia a build/descubre-y-listo-video.json.",
+    "duracion": "15-20 s, 5 planos",
+    "planos": [
+      {
+        "n": 1,
+        "parte": "Gancho",
+        "que": "Un problema concreto que la persona ya tiene hoy, con sus palabras. Pregunta o frase en primera persona; no una promesa.",
+        "ejemplo": "¿No sabes qué regalar esta Navidad?"
+      },
+      {
+        "n": 2,
+        "parte": "Problema",
+        "que": "Una escena que lo agrave un poco y haga decir «sí, me pasa».",
+        "ejemplo": "Todos los años igual: última hora y lo de siempre."
+      },
+      {
+        "n": 3,
+        "parte": "Giro",
+        "que": "Aparece el producto como solución, con la escena de después.",
+        "ejemplo": "Con unas velas hechas por ti tienes un regalo bonito para cada uno."
+      },
+      {
+        "n": 4,
+        "parte": "Puente + oferta",
+        "que": "Primero la duda de quien nunca lo ha hecho; después la guía gratis como respuesta a esa duda.",
+        "ejemplo": "¿Nunca has hecho una? Por eso preparamos una guía gratis: cinco modelos, paso a paso."
+      },
+      {
+        "n": 5,
+        "parte": "Llamada a la acción",
+        "que": "Una sola: descargar la guía gratis en la web.",
+        "ejemplo": "Descárgala gratis en descubre y listo punto com."
+      }
+    ],
+    "reglas": [
+      "El producto («vela») sale antes que la palabra «guía».",
+      "El plano 4 siempre lleva un conector que lo ate a lo anterior: «Por eso…», «Para que te salga a la primera…», «¿Nunca has hecho una? No importa…», «Si no sabes por dónde empezar…», «Todo eso está en…». Nunca empezar con «La guía trae…».",
+      "La oferta contesta al gancho: gancho de tiempo → pasos y tiempos apuntados; de miedo → tabla de problemas y soluciones; de regalo → cinco modelos para elegir. Si se puede cambiar la oferta de un vídeo por la de otro sin que se note, está mal.",
+      "Prueba de la lectura seguida: si entre el plano 3 y el 4 hace falta un «bueno, pues», falta el puente.",
+      "Variar el molde, no solo el destinatario: cambiar «abuela» por «cuñada» no es un ángulo nuevo.",
+      "Español neutro y de tú, la marca en plural, nada de dinero (tampoco «barato» ni «económico»), sin el curso y una sola llamada a la acción."
+    ],
+    "imagenes_y_carruseles": "El gancho va en el titular, la oferta en el botón y la historia en el texto principal o en las tarjetas del medio.",
+    "referencia": "Los dos mejores de la prueba de velas (orden de Jorge, 15/11/2026): v6e-08-que-vas-a-regalar-v2 y v6e-58-tu-papa-v2, con Fira Sans y el puente «¿Nunca has hecho una?» / «Una vela hecha por ti» → «Guía gratis · 5 modelos»."
+  }
+}

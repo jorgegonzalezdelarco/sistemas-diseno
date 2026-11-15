@@ -16,6 +16,8 @@ const familia = (valor) => valor.split(",")[0].replaceAll('"', "").trim();
 for (const fichero of readdirSync("build").filter((f) => f.endsWith(".css"))) {
   const tema = fichero.replace(/\.css$/, "");
   const css = readFileSync(`build/${fichero}`, "utf8");
+  // Los temas solo de modo claro tienen su propia muestra (descubre-y-listo: scripts/muestra-descubre-y-listo.mjs).
+  if (!css.includes(':root[data-theme="dark"]')) continue;
   const claro = variables(css.split(":root {")[1].split("}")[0]);
   const oscuro = variables(css.split(':root[data-theme="dark"] {')[1].split("}")[0]);
   const colores = Object.keys(oscuro);
