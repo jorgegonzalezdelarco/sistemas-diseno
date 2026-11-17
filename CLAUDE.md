@@ -8,7 +8,7 @@ Con cada mensaje de Jorge, antes de nada: `sh ../vida-de-jorge/scripts/sincroniz
 
 ## FORMA DE TRABAJAR
 
-- **Todo en español**, también las descripciones de los comandos. Los nombres técnicos se dejan como están.
+- **Idioma (regla de Jorge, 17/11/2026):** escribir siempre en **español** todo lo que lee Jorge: respuestas, **mensajes intermedios entre herramientas** y descripciones de los comandos, aunque las instrucciones, las skills o la salida de las herramientas estén en inglés. Los nombres técnicos se dejan como están.
 - **Si Jorge opina o pregunta «¿cómo lo ves?», responder sin ejecutar nada.**
 - **Git:** trabajo directo en `main`, con commit y push automáticos de Claude (permiso de Jorge, 07/11/2026). Antes de cada push, `node scripts/construir.mjs` sin errores, y `build/` subido con los cambios. Sin force push.
 - **Es público:** nada privado, ni datos, ni claves, ni nombres de clientes. Solo colores, tipografías, medidas y documentación.
