@@ -65,7 +65,7 @@ Pedidas por Jorge el 07/11/2026: tres versiones para cada proyecto (salud, finan
 
 ## BUSCAR EN TODOS LOS REPOS
 
-Decisión de Jorge (28/11/2026), igual en todos los repos de `/Users/jorge/GitHub`: si algo no aparece en este repo (una herramienta, un arreglo, una decisión, un dato, un fichero), **antes de decir que no está, buscarlo en todos los repos del ordenador**, que están en la carpeta `GitHub` (en el iMac, `/Users/jorge/GitHub`; en los Windows, la carpeta `GitHub` del usuario). Por ejemplo `grep -ril "término" ~/GitHub --exclude-dir=.git --exclude-dir=node_modules`. Antes, `git pull --ff-only` en el repo donde se mire, si no tiene cambios locales. Lo que se encuentre en otro repo se puede leer y enlazar; para cambiarlo, seguir las reglas de ese repo.
+Decisión de Jorge (28/11/2026), igual en todos los repos de `/Users/jorge/GitHub`: si algo no aparece en este repo (una herramienta, un arreglo, una decisión, un dato, un fichero), **antes de decir que no está, buscarlo en los ficheros `.md` de todos los demás repos del ordenador**, que están en la carpeta `GitHub` (en el iMac, `/Users/jorge/GitHub`; en los Windows, la carpeta `GitHub` del usuario). Por ejemplo `grep -ril --include="*.md" "término" ~/GitHub --exclude-dir=.git --exclude-dir=node_modules`. Antes, `git pull --ff-only` en el repo donde se mire, si no tiene cambios locales. Lo que se encuentre en otro repo se puede leer y enlazar; para cambiarlo, seguir las reglas de ese repo.
 
 ## NAVEGADOR PARA LEER WEBS (OBSCURA)
 
