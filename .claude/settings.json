@@ -2,6 +2,13 @@
   "enabledPlugins": {
     "example-skills@anthropic-agent-skills": false,
     "document-skills@anthropic-agent-skills": false,
-    "supabase@claude-plugins-official": false
+    "supabase@claude-plugins-official": false,
+    "hyperframes@hyperframes": false
+  },
+  "skillOverrides": {
+    "anthropic-skills:docs": "off",
+    "anthropic-skills:artifact-emulator": "off",
+    "anthropic-skills:computer-use": "off",
+    "anthropic-skills:built-in-browser": "off"
   }
 }
