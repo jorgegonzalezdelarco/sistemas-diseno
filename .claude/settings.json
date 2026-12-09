@@ -1,4 +1,5 @@
 {
+  "autoCompactWindow": 200000,
   "enabledPlugins": {
     "example-skills@anthropic-agent-skills": false,
     "document-skills@anthropic-agent-skills": false,
