@@ -1,7 +1,7 @@
 {
   "$description": "Estilo de creatividades del tema descubre-y-listo. Generado por scripts/construir.mjs desde tokens/: no editar a mano.",
   "tema": "descubre-y-listo",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "estilo": {
     "display": "\"Fira Sans\", sans-serif",
     "texto": "\"Fira Sans\", sans-serif",
