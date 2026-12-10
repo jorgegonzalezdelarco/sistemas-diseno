@@ -1,0 +1,40 @@
+{
+  "fuente": {
+    "$type": "fontFamily",
+    "$description": "Tipografía única Lexend (Google Fonts y Canva) para web, logo (peso 700), plantillas y prompts legibles sin fuente monoespaciada.",
+    "titulares": {
+      "$value": ["Lexend", "system-ui", "-apple-system", "sans-serif"]
+    },
+    "texto": {
+      "$value": ["Lexend", "system-ui", "-apple-system", "sans-serif"]
+    },
+    "cifras": {
+      "$value": ["Lexend", "system-ui", "-apple-system", "sans-serif"]
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "$description": "Radio equilibrado para tarjetas, botones y cajas del kit.",
+    "$value": { "value": 0.75, "unit": "rem" }
+  },
+  "sombra": {
+    "$type": "shadow",
+    "$description": "Sombra limpia con matiz marino para tarjetas y paneles.",
+    "$value": [
+      {
+        "color": { "colorSpace": "srgb", "components": [0.0863, 0.1647, 0.2706], "hex": "#162a45", "alpha": 0.06 },
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 1, "unit": "px" },
+        "blur": { "value": 3, "unit": "px" },
+        "spread": { "value": 0, "unit": "px" }
+      },
+      {
+        "color": { "colorSpace": "srgb", "components": [0.0863, 0.1647, 0.2706], "hex": "#162a45", "alpha": 0.1 },
+        "offsetX": { "value": 0, "unit": "px" },
+        "offsetY": { "value": 10, "unit": "px" },
+        "blur": { "value": 26, "unit": "px" },
+        "spread": { "value": 0, "unit": "px" }
+      }
+    ]
+  }
+}

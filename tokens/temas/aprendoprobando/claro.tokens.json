@@ -1,0 +1,112 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Modo claro de aprendoprobando: papel cálido editorial (#faf8f4), azul marino (#162a45), ámbar (#f2b134 / #945b00 AA) y las 4 cajas funcionales del kit.",
+    "background": { "$value": "{color.papel}" },
+    "foreground": { "$value": "{color.tinta}" },
+    "card": {
+      "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "hex": "#ffffff" }
+    },
+    "card-foreground": { "$value": "{color.tinta}" },
+    "popover": {
+      "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "hex": "#ffffff" }
+    },
+    "popover-foreground": { "$value": "{color.tinta}" },
+    "primary": { "$value": "{color.marino}" },
+    "primary-fuerte": { "$value": "{color.marino-fuerte}" },
+    "primary-foreground": {
+      "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "hex": "#ffffff" }
+    },
+    "secondary": {
+      "$value": { "colorSpace": "srgb", "components": [0.949, 0.9333, 0.902], "hex": "#f2eee6" }
+    },
+    "secondary-foreground": { "$value": "{color.marino}" },
+    "muted": {
+      "$value": { "colorSpace": "srgb", "components": [0.949, 0.9333, 0.902], "hex": "#f2eee6" }
+    },
+    "muted-foreground": {
+      "$value": { "colorSpace": "srgb", "components": [0.3216, 0.3686, 0.4392], "hex": "#525e70" }
+    },
+    "accent": {
+      "$value": { "colorSpace": "srgb", "components": [0.9961, 0.9647, 0.8235], "hex": "#fef6d2" }
+    },
+    "accent-foreground": { "$value": "{color.ambar-texto}" },
+    "destructive": {
+      "$value": { "colorSpace": "srgb", "components": [0.6078, 0.1725, 0.1725], "hex": "#9b2c2c" }
+    },
+    "destructive-foreground": {
+      "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "hex": "#ffffff" }
+    },
+    "aviso": { "$value": "{color.ambar-texto}" },
+    "border": {
+      "$value": { "colorSpace": "srgb", "components": [0.8863, 0.8667, 0.8275], "hex": "#e2ddd3" }
+    },
+    "input": {
+      "$value": { "colorSpace": "srgb", "components": [0.8353, 0.8118, 0.7647], "hex": "#d5cfc3" }
+    },
+    "ring": { "$value": "{color.ambar}" },
+    "papel": {
+      "$value": { "colorSpace": "srgb", "components": [0.9804, 0.9725, 0.9569], "hex": "#faf8f4" },
+      "$description": "Fondo editorial cálido de aprendoprobando."
+    },
+    "tinta": {
+      "$value": { "colorSpace": "srgb", "components": [0.0745, 0.1333, 0.2196], "hex": "#132238" },
+      "$description": "Tinta marina profunda para texto principal."
+    },
+    "marino": {
+      "$value": { "colorSpace": "srgb", "components": [0.0863, 0.1647, 0.2706], "hex": "#162a45" },
+      "$description": "Azul marino rector de marca y botones principales."
+    },
+    "marino-fuerte": {
+      "$value": { "colorSpace": "srgb", "components": [0.0588, 0.1176, 0.2], "hex": "#0f1e33" }
+    },
+    "ambar": {
+      "$value": { "colorSpace": "srgb", "components": [0.949, 0.6941, 0.2039], "hex": "#f2b134" },
+      "$description": "Ámbar gráfico de marca (chispa, iconos, foco y CTA en modo oscuro)."
+    },
+    "ambar-texto": {
+      "$value": { "colorSpace": "srgb", "components": [0.5804, 0.3569, 0], "hex": "#945b00" },
+      "$description": "Ámbar ocre oscurecido para texto y enlaces sobre fondo claro (contraste AA > 5:1)."
+    },
+    "kit-modifica-bg": {
+      "$value": { "colorSpace": "srgb", "components": [0.9961, 0.9647, 0.8235], "hex": "#fef6d2" },
+      "$description": "Caja amarilla del kit: MODIFICA TÚ."
+    },
+    "kit-modifica-borde": {
+      "$value": { "colorSpace": "srgb", "components": [0.851, 0.6431, 0.0157], "hex": "#d9a404" }
+    },
+    "kit-modifica-etiqueta": {
+      "$value": { "colorSpace": "srgb", "components": [0.4784, 0.3569, 0], "hex": "#7a5b00" }
+    },
+    "kit-prompt-bg": {
+      "$value": { "colorSpace": "srgb", "components": [0.8863, 0.9608, 0.9059], "hex": "#e2f5e7" },
+      "$description": "Caja verde del kit: COPIA Y PEGA EN LA IA."
+    },
+    "kit-prompt-borde": {
+      "$value": { "colorSpace": "srgb", "components": [0.149, 0.5451, 0.3137], "hex": "#268b50" }
+    },
+    "kit-prompt-etiqueta": {
+      "$value": { "colorSpace": "srgb", "components": [0.0863, 0.3686, 0.2039], "hex": "#165e34" }
+    },
+    "kit-ejemplo-bg": {
+      "$value": { "colorSpace": "srgb", "components": [0.8902, 0.9373, 0.9843], "hex": "#e3effb" },
+      "$description": "Caja azul del kit: EJEMPLO."
+    },
+    "kit-ejemplo-borde": {
+      "$value": { "colorSpace": "srgb", "components": [0.1686, 0.4235, 0.6902], "hex": "#2b6cb0" }
+    },
+    "kit-ejemplo-etiqueta": {
+      "$value": { "colorSpace": "srgb", "components": [0.1059, 0.2902, 0.4941], "hex": "#1b4a7e" }
+    },
+    "kit-revisa-bg": {
+      "$value": { "colorSpace": "srgb", "components": [0.9333, 0.9451, 0.9608], "hex": "#eef1f5" },
+      "$description": "Caja gris del kit: REVISA ANTES."
+    },
+    "kit-revisa-borde": {
+      "$value": { "colorSpace": "srgb", "components": [0.4196, 0.4706, 0.5333], "hex": "#6b7888" }
+    },
+    "kit-revisa-etiqueta": {
+      "$value": { "colorSpace": "srgb", "components": [0.2392, 0.2824, 0.3373], "hex": "#3d4856" }
+    }
+  }
+}

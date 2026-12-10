@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muestras · aprendoprobando (v0.5.0)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap">
+<style>
+:root, .claro { 
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-6: 1.5rem;
+  --espacio-8: 2rem;
+  --espacio-12: 3rem;
+  --espacio-16: 4rem;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-ordenador: 64rem;
+  --breakpoint-grande: 128rem;
+  --letra-raiz-movil: 16px;
+  --letra-raiz-tablet: 16px;
+  --letra-raiz-ordenador: 17px;
+  --letra-raiz-grande: 21px;
+  --contenido-tablet: 48rem;
+  --contenido-ordenador: 72rem;
+  --contenido-grande: 96rem;
+  --radius: 0.75rem;
+  --texto-xs: 0.75rem;
+  --texto-sm: 0.875rem;
+  --texto-base: 1rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: 1.563rem;
+  --texto-2xl: 1.953rem;
+  --texto-3xl: 2.441rem;
+  --texto-4xl: 3.052rem;
+  --fuente-titulares: Lexend, system-ui, -apple-system, sans-serif;
+  --fuente-texto: Lexend, system-ui, -apple-system, sans-serif;
+  --fuente-cifras: Lexend, system-ui, -apple-system, sans-serif;
+  --sombra: 0px 1px 3px 0px rgb(22 42 69 / 0.06), 0px 10px 26px 0px rgb(22 42 69 / 0.1);
+  --video-fuente-principal: Lexend, sans-serif;
+  --video-fuente-redondeada: Outfit, sans-serif;
+  --video-fuente-redondeada-2: "Plus Jakarta Sans", sans-serif;
+  --video-fuente-marca: Lexend, sans-serif;
+  --video-color-acento: #f2b134;
+  --video-color-tinta: #f5f4f0;
+  --video-color-fondo: #101622;
+  --video-color-marino: #162a45;
+  --video-color-tinta-pastilla: #101622;
+  --video-color-velo: rgb(16 22 34 / 0.62);
+  --video-zona-segura-arriba: 0.14;
+  --video-zona-segura-abajo: 0.35;
+  --video-zona-segura-lados: 0.06;
+  --video-formato-vertical-ancho: 1080px;
+  --video-formato-vertical-alto: 1920px;
+  --video-formato-cuadrado-ancho: 1080px;
+  --video-formato-cuadrado-alto: 1080px;
+  --video-formato-retrato-ancho: 1080px;
+  --video-formato-retrato-alto: 1350px;
+  --background: #faf8f4;
+  --foreground: #132238;
+  --card: #ffffff;
+  --card-foreground: #132238;
+  --popover: #ffffff;
+  --popover-foreground: #132238;
+  --primary: #162a45;
+  --primary-fuerte: #0f1e33;
+  --primary-foreground: #ffffff;
+  --secondary: #f2eee6;
+  --secondary-foreground: #162a45;
+  --muted: #f2eee6;
+  --muted-foreground: #525e70;
+  --accent: #fef6d2;
+  --accent-foreground: #945b00;
+  --destructive: #9b2c2c;
+  --destructive-foreground: #ffffff;
+  --aviso: #945b00;
+  --border: #e2ddd3;
+  --input: #d5cfc3;
+  --ring: #f2b134;
+  --papel: #faf8f4;
+  --tinta: #132238;
+  --marino: #162a45;
+  --marino-fuerte: #0f1e33;
+  --ambar: #f2b134;
+  --ambar-texto: #945b00;
+  --kit-modifica-bg: #fef6d2;
+  --kit-modifica-borde: #d9a404;
+  --kit-modifica-etiqueta: #7a5b00;
+  --kit-prompt-bg: #e2f5e7;
+  --kit-prompt-borde: #268b50;
+  --kit-prompt-etiqueta: #165e34;
+  --kit-ejemplo-bg: #e3effb;
+  --kit-ejemplo-borde: #2b6cb0;
+  --kit-ejemplo-etiqueta: #1b4a7e;
+  --kit-revisa-bg: #eef1f5;
+  --kit-revisa-borde: #6b7888;
+  --kit-revisa-etiqueta: #3d4856;
+ }
+.oscuro { 
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-6: 1.5rem;
+  --espacio-8: 2rem;
+  --espacio-12: 3rem;
+  --espacio-16: 4rem;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-ordenador: 64rem;
+  --breakpoint-grande: 128rem;
+  --letra-raiz-movil: 16px;
+  --letra-raiz-tablet: 16px;
+  --letra-raiz-ordenador: 17px;
+  --letra-raiz-grande: 21px;
+  --contenido-tablet: 48rem;
+  --contenido-ordenador: 72rem;
+  --contenido-grande: 96rem;
+  --radius: 0.75rem;
+  --texto-xs: 0.75rem;
+  --texto-sm: 0.875rem;
+  --texto-base: 1rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: 1.563rem;
+  --texto-2xl: 1.953rem;
+  --texto-3xl: 2.441rem;
+  --texto-4xl: 3.052rem;
+  --fuente-titulares: Lexend, system-ui, -apple-system, sans-serif;
+  --fuente-texto: Lexend, system-ui, -apple-system, sans-serif;
+  --fuente-cifras: Lexend, system-ui, -apple-system, sans-serif;
+  --sombra: 0px 1px 3px 0px rgb(22 42 69 / 0.06), 0px 10px 26px 0px rgb(22 42 69 / 0.1);
+  --video-fuente-principal: Lexend, sans-serif;
+  --video-fuente-redondeada: Outfit, sans-serif;
+  --video-fuente-redondeada-2: "Plus Jakarta Sans", sans-serif;
+  --video-fuente-marca: Lexend, sans-serif;
+  --video-color-acento: #f2b134;
+  --video-color-tinta: #f5f4f0;
+  --video-color-fondo: #101622;
+  --video-color-marino: #162a45;
+  --video-color-tinta-pastilla: #101622;
+  --video-color-velo: rgb(16 22 34 / 0.62);
+  --video-zona-segura-arriba: 0.14;
+  --video-zona-segura-abajo: 0.35;
+  --video-zona-segura-lados: 0.06;
+  --video-formato-vertical-ancho: 1080px;
+  --video-formato-vertical-alto: 1920px;
+  --video-formato-cuadrado-ancho: 1080px;
+  --video-formato-cuadrado-alto: 1080px;
+  --video-formato-retrato-ancho: 1080px;
+  --video-formato-retrato-alto: 1350px;
+  --background: #faf8f4;
+  --foreground: #132238;
+  --card: #ffffff;
+  --card-foreground: #132238;
+  --popover: #ffffff;
+  --popover-foreground: #132238;
+  --primary: #162a45;
+  --primary-fuerte: #0f1e33;
+  --primary-foreground: #ffffff;
+  --secondary: #f2eee6;
+  --secondary-foreground: #162a45;
+  --muted: #f2eee6;
+  --muted-foreground: #525e70;
+  --accent: #fef6d2;
+  --accent-foreground: #945b00;
+  --destructive: #9b2c2c;
+  --destructive-foreground: #ffffff;
+  --aviso: #945b00;
+  --border: #e2ddd3;
+  --input: #d5cfc3;
+  --ring: #f2b134;
+  --papel: #faf8f4;
+  --tinta: #132238;
+  --marino: #162a45;
+  --marino-fuerte: #0f1e33;
+  --ambar: #f2b134;
+  --ambar-texto: #945b00;
+  --kit-modifica-bg: #fef6d2;
+  --kit-modifica-borde: #d9a404;
+  --kit-modifica-etiqueta: #7a5b00;
+  --kit-prompt-bg: #e2f5e7;
+  --kit-prompt-borde: #268b50;
+  --kit-prompt-etiqueta: #165e34;
+  --kit-ejemplo-bg: #e3effb;
+  --kit-ejemplo-borde: #2b6cb0;
+  --kit-ejemplo-etiqueta: #1b4a7e;
+  --kit-revisa-bg: #eef1f5;
+  --kit-revisa-borde: #6b7888;
+  --kit-revisa-etiqueta: #3d4856;
+ 
+  --background: #101622;
+  --foreground: #f5f4f0;
+  --card: #172030;
+  --card-foreground: #f5f4f0;
+  --popover: #172030;
+  --popover-foreground: #f5f4f0;
+  --primary: #f2b134;
+  --primary-fuerte: #f7c35c;
+  --primary-foreground: #101622;
+  --secondary: #202c40;
+  --secondary-foreground: #f5f4f0;
+  --muted: #202c40;
+  --muted-foreground: #aeb8c7;
+  --accent: #2b230a;
+  --accent-foreground: #f7c35c;
+  --destructive: #e55353;
+  --destructive-foreground: #101622;
+  --aviso: #f7c35c;
+  --border: #2d3c54;
+  --input: #394b68;
+  --ring: #f2b134;
+  --papel: #101622;
+  --tinta: #f5f4f0;
+  --marino: #162a45;
+  --marino-fuerte: #0f1e33;
+  --ambar: #f2b134;
+  --ambar-texto: #f7c35c;
+  --kit-modifica-bg: #2b230a;
+  --kit-modifica-borde: #c99700;
+  --kit-modifica-etiqueta: #fcd34d;
+  --kit-prompt-bg: #0f291b;
+  --kit-prompt-borde: #2d9a5b;
+  --kit-prompt-etiqueta: #6ee7a0;
+  --kit-ejemplo-bg: #10243a;
+  --kit-ejemplo-borde: #3b82c4;
+  --kit-ejemplo-etiqueta: #93c5fd;
+  --kit-revisa-bg: #1b232e;
+  --kit-revisa-borde: #5a687a;
+  --kit-revisa-etiqueta: #cbd5e1;
+ }
+* { box-sizing: border-box; }
+body { margin: 0; background: #e9e4db; color: var(--foreground); font: 400 1rem/1.6 var(--fuente-texto); padding: 32px 16px; }
+.hoja { max-width: 1140px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+.panel { background: var(--background); color: var(--foreground); border-radius: 16px; padding: clamp(20px, 4vw, 40px); display: flex; flex-direction: column; gap: 20px; border: 1px solid var(--border); }
+h1, h2, h3 { font-family: var(--fuente-titulares); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
+.rotulo { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ambar-texto); font-weight: 700; margin: 0; }
+.tenue { color: var(--muted-foreground); margin: 0; }
+.justificado { text-align: justify; hyphens: none; }
+.logo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.logo-card { border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; align-items: center; gap: 12px; border: 1px solid var(--border); }
+.logo-lockup { display: flex; align-items: center; gap: 12px; }
+.wordmark { font-family: var(--fuente-titulares); font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
+.color { display: flex; flex-direction: column; gap: 4px; }
+.pastilla { height: 58px; border-radius: var(--radius); border: 1px solid var(--border); }
+.nombre { font-size: 12.5px; font-weight: 600; margin: 0; }
+.valor { font-size: 11.5px; color: var(--muted-foreground); margin: 0; }
+.tabla { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+.par { display: inline-block; padding: 2px 10px; border-radius: 6px; font-weight: 700; border: 1px solid var(--border); }
+.ok { color: #165e34; font-weight: 700; }
+.oscuro .ok { color: #6ee7a0; }
+.mal { color: #9b2c2c; font-weight: 700; }
+.fila { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.boton { display: inline-flex; align-items: center; justify-content: center; padding: 12px 22px; border-radius: var(--radius); border: 1px solid transparent; font: 700 15px var(--fuente-texto); background: var(--primary); color: var(--primary-foreground); cursor: pointer; }
+.boton.secundario { background: var(--secondary); color: var(--secondary-foreground); border-color: var(--border); }
+.tarjeta { background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--sombra); padding: 22px; max-width: 440px; display: flex; flex-direction: column; gap: 10px; }
+.kit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.kit-box { border: 2px solid; border-radius: var(--radius); padding: 16px; }
+.kit-lbl { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin: 0 0 8px; }
+.kit-txt { font-size: 13.5px; margin: 0; text-align: justify; hyphens: none; }
+.marco { position: relative; width: 100%; max-width: 320px; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #101622; color: #f5f4f0; flex: none; }
+.marco .zona { position: absolute; left: 0; right: 0; background: repeating-linear-gradient(45deg, rgba(255,255,255,.08) 0 8px, transparent 8px 16px); border: 0 dashed rgba(242,177,52,.85); }
+.marco .arriba { top: 0; height: 14.000000000000002%; border-bottom-width: 2px; }
+.marco .abajo { bottom: 0; height: 35%; border-top-width: 2px; }
+.marco .pildora { position: absolute; left: 6%; top: calc(14.000000000000002% + 10px); background: rgb(16 22 34 / 0.62); border: 1px solid #2d3c54; padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.marco .titulo { position: absolute; left: 6%; right: 6%; top: 30%; font-size: 30px; font-weight: 700; line-height: 1.15; margin: 0; }
+</style>
+</head>
+<body>
+<main class="hoja">
+  <section class="panel claro">
+    <p class="rotulo">Sistemas de diseño · tema · v0.5.0</p>
+    <h1 style="font-size: clamp(2rem, 4.5vw, 3rem)">aprendoprobando</h1>
+    <p class="tenue justificado">Tech aprendizaje del futuro con aire editorial limpio y cercano: papel cálido (#faf8f4), azul marino (#162a45), ámbar (#f2b134 / #945b00 AA), modo oscuro (#101622) y tipografía única <strong>Lexend</strong> (web, logo en peso 700, Canva, prompts legibles y vídeo).</p>
+    <div class="logo-grid">
+      <div class="logo-card" style="background:#faf8f4">
+<div class="logo-lockup">
+  <svg width="46" height="46" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <path d="M8 19L24.5 28.2Q29.5 31 29.5 36.8L29.5 56L8 44.5Z" fill="#162a45"/>
+    <path d="M56 19L39.5 28.2Q34.5 31 34.5 36.8L34.5 56L56 44.5Z" fill="#162a45"/>
+    <path d="M32 6.5Q33.2 15.8 42.5 17Q33.2 18.2 32 28.5Q30.8 18.2 21.5 17Q30.8 15.8 32 6.5Z" fill="#e5a024"/>
+  </svg>
+  <span class="wordmark"><span style="color:#162a45">aprendo</span><span style="color:#c9830a;margin-left:0.13em">probando</span></span>
+</div><span class="valor">Logo claro · hueco 0.13 em · Lexend 700</span></div>
+      <div class="logo-card" style="background:#101622;border-color:#2d3c54">
+<div class="logo-lockup">
+  <svg width="46" height="46" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <path d="M8 19L24.5 28.2Q29.5 31 29.5 36.8L29.5 56L8 44.5Z" fill="#f5f4f0"/>
+    <path d="M56 19L39.5 28.2Q34.5 31 34.5 36.8L34.5 56L56 44.5Z" fill="#f5f4f0"/>
+    <path d="M32 6.5Q33.2 15.8 42.5 17Q33.2 18.2 32 28.5Q30.8 18.2 21.5 17Q30.8 15.8 32 6.5Z" fill="#f2b134"/>
+  </svg>
+  <span class="wordmark"><span style="color:#f5f4f0">aprendo</span><span style="color:#f2b134;margin-left:0.13em">probando</span></span>
+</div><span class="valor" style="color:#aeb8c7">Logo oscuro · hueco 0.13 em · Lexend 700</span></div>
+    </div>
+  </section>
+
+  <section class="panel claro">
+    <h2 class="rotulo">Colores · modo claro (Papel #faf8f4)</h2>
+    <div class="rejilla"><div class="color"><div class="pastilla" style="background:#faf8f4"></div><p class="nombre">background</p><p class="valor">#faf8f4</p></div><div class="color"><div class="pastilla" style="background:#ffffff"></div><p class="nombre">card</p><p class="valor">#ffffff</p></div><div class="color"><div class="pastilla" style="background:#f2eee6"></div><p class="nombre">secondary</p><p class="valor">#f2eee6</p></div><div class="color"><div class="pastilla" style="background:#e2ddd3"></div><p class="nombre">border</p><p class="valor">#e2ddd3</p></div><div class="color"><div class="pastilla" style="background:#132238"></div><p class="nombre">foreground</p><p class="valor">#132238</p></div><div class="color"><div class="pastilla" style="background:#525e70"></div><p class="nombre">muted-foreground</p><p class="valor">#525e70</p></div><div class="color"><div class="pastilla" style="background:#162a45"></div><p class="nombre">primary</p><p class="valor">#162a45</p></div><div class="color"><div class="pastilla" style="background:#0f1e33"></div><p class="nombre">primary-fuerte</p><p class="valor">#0f1e33</p></div><div class="color"><div class="pastilla" style="background:#f2b134"></div><p class="nombre">ambar</p><p class="valor">#f2b134</p></div><div class="color"><div class="pastilla" style="background:#945b00"></div><p class="nombre">ambar-texto</p><p class="valor">#945b00</p></div><div class="color"><div class="pastilla" style="background:#9b2c2c"></div><p class="nombre">destructive</p><p class="valor">#9b2c2c</p></div><div class="color"><div class="pastilla" style="background:#fef6d2"></div><p class="nombre">kit-modifica-bg</p><p class="valor">#fef6d2</p></div><div class="color"><div class="pastilla" style="background:#e2f5e7"></div><p class="nombre">kit-prompt-bg</p><p class="valor">#e2f5e7</p></div><div class="color"><div class="pastilla" style="background:#e3effb"></div><p class="nombre">kit-ejemplo-bg</p><p class="valor">#e3effb</p></div><div class="color"><div class="pastilla" style="background:#eef1f5"></div><p class="nombre">kit-revisa-bg</p><p class="valor">#eef1f5</p></div></div>
+    <div class="tabla"><table><tr><th>Par</th><th>Tokens</th><th>Contraste WCAG</th></tr><tr><td>Texto sobre fondo claro</td><td><span class="par" style="color:#132238;background:#faf8f4">Aa</span> <code>--foreground</code> / <code>--background</code></td><td class="ok">15,07:1 AA</td></tr>
+<tr><td>Texto secundario sobre fondo</td><td><span class="par" style="color:#525e70;background:#faf8f4">Aa</span> <code>--muted-foreground</code> / <code>--background</code></td><td class="ok">6,20:1 AA</td></tr>
+<tr><td>Botón principal</td><td><span class="par" style="color:#ffffff;background:#162a45">Aa</span> <code>--primary-foreground</code> / <code>--primary</code></td><td class="ok">14,47:1 AA</td></tr>
+<tr><td>Enlace / texto ámbar sobre fondo</td><td><span class="par" style="color:#945b00;background:#faf8f4">Aa</span> <code>--ambar-texto</code> / <code>--background</code></td><td class="ok">5,27:1 AA</td></tr>
+<tr><td>Caja amarilla · etiqueta</td><td><span class="par" style="color:#7a5b00;background:#fef6d2">Aa</span> <code>--kit-modifica-etiqueta</code> / <code>--kit-modifica-bg</code></td><td class="ok">5,81:1 AA</td></tr>
+<tr><td>Caja verde · etiqueta</td><td><span class="par" style="color:#165e34;background:#e2f5e7">Aa</span> <code>--kit-prompt-etiqueta</code> / <code>--kit-prompt-bg</code></td><td class="ok">6,87:1 AA</td></tr>
+<tr><td>Caja azul · etiqueta</td><td><span class="par" style="color:#1b4a7e;background:#e3effb">Aa</span> <code>--kit-ejemplo-etiqueta</code> / <code>--kit-ejemplo-bg</code></td><td class="ok">7,74:1 AA</td></tr>
+<tr><td>Caja gris · etiqueta</td><td><span class="par" style="color:#3d4856;background:#eef1f5">Aa</span> <code>--kit-revisa-etiqueta</code> / <code>--kit-revisa-bg</code></td><td class="ok">8,20:1 AA</td></tr></table></div>
+  </section>
+
+  <section class="panel oscuro">
+    <h2 class="rotulo">Colores · modo oscuro (Noche #101622)</h2>
+    <div class="rejilla"><div class="color"><div class="pastilla" style="background:#101622"></div><p class="nombre">background</p><p class="valor">#101622</p></div><div class="color"><div class="pastilla" style="background:#172030"></div><p class="nombre">card</p><p class="valor">#172030</p></div><div class="color"><div class="pastilla" style="background:#202c40"></div><p class="nombre">secondary</p><p class="valor">#202c40</p></div><div class="color"><div class="pastilla" style="background:#2d3c54"></div><p class="nombre">border</p><p class="valor">#2d3c54</p></div><div class="color"><div class="pastilla" style="background:#f5f4f0"></div><p class="nombre">foreground</p><p class="valor">#f5f4f0</p></div><div class="color"><div class="pastilla" style="background:#aeb8c7"></div><p class="nombre">muted-foreground</p><p class="valor">#aeb8c7</p></div><div class="color"><div class="pastilla" style="background:#f2b134"></div><p class="nombre">primary</p><p class="valor">#f2b134</p></div><div class="color"><div class="pastilla" style="background:#f7c35c"></div><p class="nombre">primary-fuerte</p><p class="valor">#f7c35c</p></div><div class="color"><div class="pastilla" style="background:#f2b134"></div><p class="nombre">ambar</p><p class="valor">#f2b134</p></div><div class="color"><div class="pastilla" style="background:#f7c35c"></div><p class="nombre">ambar-texto</p><p class="valor">#f7c35c</p></div><div class="color"><div class="pastilla" style="background:#e55353"></div><p class="nombre">destructive</p><p class="valor">#e55353</p></div><div class="color"><div class="pastilla" style="background:#2b230a"></div><p class="nombre">kit-modifica-bg</p><p class="valor">#2b230a</p></div><div class="color"><div class="pastilla" style="background:#0f291b"></div><p class="nombre">kit-prompt-bg</p><p class="valor">#0f291b</p></div><div class="color"><div class="pastilla" style="background:#10243a"></div><p class="nombre">kit-ejemplo-bg</p><p class="valor">#10243a</p></div><div class="color"><div class="pastilla" style="background:#1b232e"></div><p class="nombre">kit-revisa-bg</p><p class="valor">#1b232e</p></div></div>
+    <div class="tabla"><table><tr><th>Par</th><th>Tokens</th><th>Contraste WCAG</th></tr><tr><td>Texto sobre fondo oscuro</td><td><span class="par" style="color:#f5f4f0;background:#101622">Aa</span> <code>--foreground</code> / <code>--background</code></td><td class="ok">16,45:1 AA</td></tr>
+<tr><td>Texto secundario sobre oscuro</td><td><span class="par" style="color:#aeb8c7;background:#101622">Aa</span> <code>--muted-foreground</code> / <code>--background</code></td><td class="ok">9,04:1 AA</td></tr>
+<tr><td>Botón principal ámbar</td><td><span class="par" style="color:#101622;background:#f2b134">Aa</span> <code>--primary-foreground</code> / <code>--primary</code></td><td class="ok">9,58:1 AA</td></tr>
+<tr><td>Enlace / texto ámbar sobre oscuro</td><td><span class="par" style="color:#f7c35c;background:#101622">Aa</span> <code>--ambar-texto</code> / <code>--background</code></td><td class="ok">11,13:1 AA</td></tr>
+<tr><td>Caja amarilla oscura · etiqueta</td><td><span class="par" style="color:#fcd34d;background:#2b230a">Aa</span> <code>--kit-modifica-etiqueta</code> / <code>--kit-modifica-bg</code></td><td class="ok">10,81:1 AA</td></tr>
+<tr><td>Caja verde oscura · etiqueta</td><td><span class="par" style="color:#6ee7a0;background:#0f291b">Aa</span> <code>--kit-prompt-etiqueta</code> / <code>--kit-prompt-bg</code></td><td class="ok">10,05:1 AA</td></tr></table></div>
+  </section>
+
+  <section class="panel claro">
+    <h2 class="rotulo">Tipografía única · Lexend</h2>
+    <p style="margin:2px 0;font-size:var(--texto-4xl);font-weight:700"><span class="valor" style="display:inline-block;width:130px">texto-4xl · 3.052rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-3xl);font-weight:700"><span class="valor" style="display:inline-block;width:130px">texto-3xl · 2.441rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-2xl);font-weight:700"><span class="valor" style="display:inline-block;width:130px">texto-2xl · 1.953rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-xl);font-weight:400"><span class="valor" style="display:inline-block;width:130px">texto-xl · 1.563rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-lg);font-weight:400"><span class="valor" style="display:inline-block;width:130px">texto-lg · 1.25rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-base);font-weight:400"><span class="valor" style="display:inline-block;width:130px">texto-base · 1rem</span>El futuro de aprender, probado</p><p style="margin:2px 0;font-size:var(--texto-sm);font-weight:400"><span class="valor" style="display:inline-block;width:130px">texto-sm · 0.875rem</span>El futuro de aprender, probado</p>
+  </section>
+
+  <section class="panel claro">
+    <h2 class="rotulo">Piezas y las 4 cajas del kit · modo claro</h2>
+    <div class="fila">
+      <button class="boton">Descargar el Kit (29 €)</button>
+      <button class="boton secundario">Ver ejemplo gratuito</button>
+      <span style="color:var(--ambar-texto);font-weight:700;font-size:14px">✦ Pago único · PDF + Canva</span>
+    </div>
+    <div class="tarjeta">
+      <h3>La IA propone, tú decides</h3>
+      <p class="tenue justificado">Todos los textos corridos van justificados sin guiones al final de línea. Los prompts usan Lexend con los campos entre corchetes en negrita para máxima legibilidad.</p>
+    </div>
+    
+<div class="kit-grid">
+  <div class="kit-box" style="background:var(--kit-modifica-bg);border-color:var(--kit-modifica-borde)">
+    <p class="kit-lbl" style="color:var(--kit-modifica-etiqueta)">MODIFICA TÚ</p>
+    <p class="kit-txt">Sustituye <strong>[ASIGNATURA]</strong>, <strong>[NIVEL]</strong>, <strong>[TEMA]</strong> y <strong>[CRITERIOS]</strong> antes de copiar.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-prompt-bg);border-color:var(--kit-prompt-borde)">
+    <p class="kit-lbl" style="color:var(--kit-prompt-etiqueta)">COPIA Y PEGA EN LA IA</p>
+    <p class="kit-txt" style="line-height:1.65">Actúa como docente de <strong>[ASIGNATURA]</strong> de <strong>[NIVEL]</strong>. Dame feedback en 4 puntos citando frases reales.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-ejemplo-bg);border-color:var(--kit-ejemplo-borde)">
+    <p class="kit-lbl" style="color:var(--kit-ejemplo-etiqueta)">EJEMPLO</p>
+    <p class="kit-txt">Entrada real de 2.º ESO y salida anotada explicando por qué cada punto mejora el texto.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-revisa-bg);border-color:var(--kit-revisa-borde)">
+    <p class="kit-lbl" style="color:var(--kit-revisa-etiqueta)">REVISA ANTES</p>
+    <p class="kit-txt">Sin datos personales del alumnado · Citas verificadas · La nota final la decides tú.</p>
+  </div>
+</div>
+  </section>
+
+  <section class="panel oscuro">
+    <h2 class="rotulo">Piezas y las 4 cajas del kit · modo oscuro</h2>
+    <div class="fila">
+      <button class="boton">Descargar el Kit (29 €)</button>
+      <button class="boton secundario">Ver ejemplo gratuito</button>
+      <span style="color:var(--ambar-texto);font-weight:700;font-size:14px">✦ Pago único · PDF + Canva</span>
+    </div>
+    
+<div class="kit-grid">
+  <div class="kit-box" style="background:var(--kit-modifica-bg);border-color:var(--kit-modifica-borde)">
+    <p class="kit-lbl" style="color:var(--kit-modifica-etiqueta)">MODIFICA TÚ</p>
+    <p class="kit-txt">Sustituye <strong>[ASIGNATURA]</strong>, <strong>[NIVEL]</strong>, <strong>[TEMA]</strong> y <strong>[CRITERIOS]</strong> antes de copiar.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-prompt-bg);border-color:var(--kit-prompt-borde)">
+    <p class="kit-lbl" style="color:var(--kit-prompt-etiqueta)">COPIA Y PEGA EN LA IA</p>
+    <p class="kit-txt" style="line-height:1.65">Actúa como docente de <strong>[ASIGNATURA]</strong> de <strong>[NIVEL]</strong>. Dame feedback en 4 puntos citando frases reales.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-ejemplo-bg);border-color:var(--kit-ejemplo-borde)">
+    <p class="kit-lbl" style="color:var(--kit-ejemplo-etiqueta)">EJEMPLO</p>
+    <p class="kit-txt">Entrada real de 2.º ESO y salida anotada explicando por qué cada punto mejora el texto.</p>
+  </div>
+  <div class="kit-box" style="background:var(--kit-revisa-bg);border-color:var(--kit-revisa-borde)">
+    <p class="kit-lbl" style="color:var(--kit-revisa-etiqueta)">REVISA ANTES</p>
+    <p class="kit-txt">Sin datos personales del alumnado · Citas verificadas · La nota final la decides tú.</p>
+  </div>
+</div>
+  </section>
+
+  <section class="panel claro">
+    <h2 class="rotulo">Creatividades · fotograma 9:16 y zona segura</h2>
+    <div class="fila" style="align-items:flex-start">
+      <div class="marco">
+        <div class="zona arriba"></div>
+        <div class="zona abajo"></div>
+        <span class="pildora"><span style="color:#f2b134">✦</span> aprendoprobando</span>
+        <p class="titulo">La IA dijo que era perfecto. <span style="color:#f2b134">No lo era.</span></p>
+      </div>
+      <div style="flex:1;min-width:260px">
+        <p class="tenue justificado">Zona segura: 14 % arriba, 35 % abajo y 6 % a los lados. Tipografía <strong>Lexend, sans-serif</strong>, fondo <code>#101622</code> y acento <code>#f2b134</code>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

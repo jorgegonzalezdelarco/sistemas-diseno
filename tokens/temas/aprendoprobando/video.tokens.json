@@ -1,0 +1,73 @@
+{
+  "video": {
+    "$description": "Creatividades de aprendoprobando (Reels, TikTok, Shorts y anuncios): tipografía Lexend, fondo azul noche #101622 y acento ámbar #f2b134.",
+    "fuente": {
+      "$type": "fontFamily",
+      "principal": {
+        "$value": ["Lexend", "sans-serif"],
+        "$description": "Tipografía principal para titulares, subtítulos y chips."
+      },
+      "redondeada": {
+        "$value": ["Outfit", "sans-serif"],
+        "$description": "Alternativa suave si hace falta contraste en una serie."
+      },
+      "redondeada-2": {
+        "$value": ["Plus Jakarta Sans", "sans-serif"],
+        "$description": "Segunda alternativa limpia."
+      },
+      "marca": {
+        "$value": ["Lexend", "sans-serif"],
+        "$description": "Píldora de marca aprendoprobando."
+      }
+    },
+    "color": {
+      "$type": "color",
+      "acento": {
+        "$value": { "colorSpace": "srgb", "components": [0.949, 0.6941, 0.2039], "hex": "#f2b134" },
+        "$description": "Ámbar de marca para palabras destacadas y karaoke."
+      },
+      "tinta": {
+        "$value": { "colorSpace": "srgb", "components": [0.9608, 0.9569, 0.9412], "hex": "#f5f4f0" },
+        "$description": "Texto principal claro sobre el vídeo."
+      },
+      "fondo": {
+        "$value": { "colorSpace": "srgb", "components": [0.0627, 0.0863, 0.1333], "hex": "#101622" },
+        "$description": "Fondo azul noche detrás de los clips."
+      },
+      "marino": {
+        "$value": { "colorSpace": "srgb", "components": [0.0863, 0.1647, 0.2706], "hex": "#162a45" }
+      },
+      "tinta-pastilla": {
+        "$value": { "colorSpace": "srgb", "components": [0.0627, 0.0863, 0.1333], "hex": "#101622" },
+        "$description": "Texto sobre chips o botones en ámbar o papel."
+      },
+      "velo": {
+        "$value": { "colorSpace": "srgb", "components": [0.0627, 0.0863, 0.1333], "hex": "#101622", "alpha": 0.62 },
+        "$description": "Fondo translúcido de la píldora de marca."
+      }
+    },
+    "zona-segura": {
+      "$type": "number",
+      "$description": "Márgenes seguros de Reels, Stories y TikTok.",
+      "arriba": { "$value": 0.14 },
+      "abajo": { "$value": 0.35 },
+      "lados": { "$value": 0.06 }
+    },
+    "formato": {
+      "$type": "dimension",
+      "$description": "Formatos de vídeo e imagen: 9:16, 1:1 y 4:5.",
+      "vertical": {
+        "ancho": { "$value": { "value": 1080, "unit": "px" } },
+        "alto": { "$value": { "value": 1920, "unit": "px" } }
+      },
+      "cuadrado": {
+        "ancho": { "$value": { "value": 1080, "unit": "px" } },
+        "alto": { "$value": { "value": 1080, "unit": "px" } }
+      },
+      "retrato": {
+        "ancho": { "$value": { "value": 1080, "unit": "px" } },
+        "alto": { "$value": { "value": 1350, "unit": "px" } }
+      }
+    }
+  }
+}

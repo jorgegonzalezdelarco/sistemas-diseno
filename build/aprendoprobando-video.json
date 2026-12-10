@@ -1,0 +1,94 @@
+{
+  "$description": "Estilo de creatividades del tema aprendoprobando. Generado por scripts/construir.mjs desde tokens/: no editar a mano.",
+  "tema": "aprendoprobando",
+  "version": "0.5.0",
+  "estilo": {
+    "display": "Lexend, sans-serif",
+    "texto": "Lexend, sans-serif",
+    "acento": "#f2b134"
+  },
+  "alternativas": {
+    "redondeada": {
+      "display": "Outfit, sans-serif",
+      "texto": "Outfit, sans-serif"
+    },
+    "redondeada-2": {
+      "display": "\"Plus Jakarta Sans\", sans-serif",
+      "texto": "\"Plus Jakarta Sans\", sans-serif"
+    }
+  },
+  "fuentes": {
+    "principal": "Lexend, sans-serif",
+    "redondeada": "Outfit, sans-serif",
+    "redondeada-2": "\"Plus Jakarta Sans\", sans-serif",
+    "marca": "Lexend, sans-serif"
+  },
+  "colores": {
+    "acento": "#f2b134",
+    "tinta": "#f5f4f0",
+    "fondo": "#101622",
+    "marino": "#162a45",
+    "tinta-pastilla": "#101622",
+    "velo": "rgb(16 22 34 / 0.62)"
+  },
+  "web": {
+    "background": "#faf8f4",
+    "foreground": "#132238",
+    "card": "#ffffff",
+    "card-foreground": "#132238",
+    "popover": "#ffffff",
+    "popover-foreground": "#132238",
+    "primary": "#162a45",
+    "primary-fuerte": "#0f1e33",
+    "primary-foreground": "#ffffff",
+    "secondary": "#f2eee6",
+    "secondary-foreground": "#162a45",
+    "muted": "#f2eee6",
+    "muted-foreground": "#525e70",
+    "accent": "#fef6d2",
+    "accent-foreground": "#945b00",
+    "destructive": "#9b2c2c",
+    "destructive-foreground": "#ffffff",
+    "aviso": "#945b00",
+    "border": "#e2ddd3",
+    "input": "#d5cfc3",
+    "ring": "#f2b134",
+    "papel": "#faf8f4",
+    "tinta": "#132238",
+    "marino": "#162a45",
+    "marino-fuerte": "#0f1e33",
+    "ambar": "#f2b134",
+    "ambar-texto": "#945b00",
+    "kit-modifica-bg": "#fef6d2",
+    "kit-modifica-borde": "#d9a404",
+    "kit-modifica-etiqueta": "#7a5b00",
+    "kit-prompt-bg": "#e2f5e7",
+    "kit-prompt-borde": "#268b50",
+    "kit-prompt-etiqueta": "#165e34",
+    "kit-ejemplo-bg": "#e3effb",
+    "kit-ejemplo-borde": "#2b6cb0",
+    "kit-ejemplo-etiqueta": "#1b4a7e",
+    "kit-revisa-bg": "#eef1f5",
+    "kit-revisa-borde": "#6b7888",
+    "kit-revisa-etiqueta": "#3d4856"
+  },
+  "zona_segura": {
+    "arriba": 0.14,
+    "abajo": 0.35,
+    "lados": 0.06
+  },
+  "formatos": {
+    "9:16": {
+      "ancho": 1080,
+      "alto": 1920
+    },
+    "1:1": {
+      "ancho": 1080,
+      "alto": 1080
+    },
+    "4:5": {
+      "ancho": 1080,
+      "alto": 1350
+    }
+  }
+}
