@@ -61,7 +61,7 @@ const pastilla = (n, val) => `<div class="color"><div class="pastilla" style="ba
 
 const logoSvg = (wing, spark, w1, w2) => `
 <div class="logo-lockup">
-  <svg width="46" height="46" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <svg style="margin-top:4px" width="46" height="46" viewBox="0 0 64 64" fill="none" aria-hidden="true">
     <path d="M8 19L24.5 28.2Q29.5 31 29.5 36.8L29.5 56L8 44.5Z" fill="${wing}"/>
     <path d="M56 19L39.5 28.2Q34.5 31 34.5 36.8L34.5 56L56 44.5Z" fill="${wing}"/>
     <path d="M32 6.5Q33.2 15.8 42.5 17Q33.2 18.2 32 28.5Q30.8 18.2 21.5 17Q30.8 15.8 32 6.5Z" fill="${spark}"/>
@@ -151,9 +151,10 @@ td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--bor
     <h1 style="font-size: clamp(2rem, 4.5vw, 3rem)">aprendoprobando</h1>
     <p class="tenue justificado">Tech aprendizaje del futuro con aire editorial limpio y cercano: papel cálido (#faf8f4), azul marino (#162a45), ámbar (#f2b134 / #945b00 AA), modo oscuro (#101622) y tipografía única <strong>Lexend</strong> (web, logo en peso 700, Canva, prompts legibles y vídeo).</p>
     <div class="logo-grid">
-      <div class="logo-card" style="background:#faf8f4">${logoSvg("#162a45", "#e5a024", "#162a45", "#c9830a")}<span class="valor">Logo claro · hueco 0.13 em · Lexend 700</span></div>
+      <div class="logo-card" style="background:#faf8f4">${logoSvg("#162a45", "#f2b134", "#162a45", "#945b00")}<span class="valor">Logo claro · hueco 0.13 em · Lexend 700</span></div>
       <div class="logo-card" style="background:#101622;border-color:#2d3c54">${logoSvg("#f5f4f0", "#f2b134", "#f5f4f0", "#f2b134")}<span class="valor" style="color:#aeb8c7">Logo oscuro · hueco 0.13 em · Lexend 700</span></div>
     </div>
+    <p class="tenue justificado" style="margin-top:20px"><strong>Cuándo usar cada logo.</strong> Logo claro (marino y ámbar oscuro #945b00) sobre papel o blanco; logo oscuro (tinta y ámbar #f2b134) sobre #101622 o marino. Icono (libro blanco y chispa sobre marino): avatares, apps y redes. Favicon: la pestaña del navegador. Símbolo suelto: cuando el nombre ya aparece al lado. Espacio de seguridad: la altura de la «o» alrededor del logo. Tamaño mínimo: 120 px de ancho el logo completo y 24 px el icono. No se cambia el ámbar por otro tono ni se separa la chispa del libro.</p>
   </section>
 
   <section class="panel claro">

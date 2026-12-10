@@ -1,26 +1,14 @@
 {
   "$description": "Estilo de creatividades del tema aprendoprobando. Generado por scripts/construir.mjs desde tokens/: no editar a mano.",
   "tema": "aprendoprobando",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "estilo": {
     "display": "Lexend, sans-serif",
     "texto": "Lexend, sans-serif",
     "acento": "#f2b134"
   },
-  "alternativas": {
-    "redondeada": {
-      "display": "Outfit, sans-serif",
-      "texto": "Outfit, sans-serif"
-    },
-    "redondeada-2": {
-      "display": "\"Plus Jakarta Sans\", sans-serif",
-      "texto": "\"Plus Jakarta Sans\", sans-serif"
-    }
-  },
   "fuentes": {
     "principal": "Lexend, sans-serif",
-    "redondeada": "Outfit, sans-serif",
-    "redondeada-2": "\"Plus Jakarta Sans\", sans-serif",
     "marca": "Lexend, sans-serif"
   },
   "colores": {
@@ -51,7 +39,7 @@
     "destructive-foreground": "#ffffff",
     "aviso": "#945b00",
     "border": "#e2ddd3",
-    "input": "#d5cfc3",
+    "input": "#8f8777",
     "ring": "#f2b134",
     "papel": "#faf8f4",
     "tinta": "#132238",
@@ -60,7 +48,7 @@
     "ambar": "#f2b134",
     "ambar-texto": "#945b00",
     "kit-modifica-bg": "#fef6d2",
-    "kit-modifica-borde": "#d9a404",
+    "kit-modifica-borde": "#b08000",
     "kit-modifica-etiqueta": "#7a5b00",
     "kit-prompt-bg": "#e2f5e7",
     "kit-prompt-borde": "#268b50",

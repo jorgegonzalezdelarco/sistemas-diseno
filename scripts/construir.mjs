@@ -112,10 +112,10 @@ for (const tema of readdirSync("tokens/temas")) {
       tema,
       version: JSON.parse(readFileSync("package.json", "utf8")).version,
       estilo: { display: v("fuente.principal"), texto: v("fuente.principal"), acento: v("color.acento") },
-      alternativas: {
+      ...(video.has("video.fuente.redondeada") ? { alternativas: {
         redondeada: { display: v("fuente.redondeada"), texto: v("fuente.redondeada") },
         "redondeada-2": { display: v("fuente.redondeada-2"), texto: v("fuente.redondeada-2") },
-      },
+      } } : {}),
       fuentes: Object.fromEntries([...video].filter(([r]) => r.startsWith("video.fuente.")).map(([r]) => [r.slice(13), valor(r)])),
       colores: Object.fromEntries([...video].filter(([r]) => r.startsWith("video.color.")).map(([r]) => [r.slice(12), valor(r)])),
       web: Object.fromEntries([...claro].map(([r]) => [r.slice(6), valor(r)])),

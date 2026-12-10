@@ -3,17 +3,10 @@
     "$description": "Creatividades de aprendoprobando (Reels, TikTok, Shorts y anuncios): tipografía Lexend, fondo azul noche #101622 y acento ámbar #f2b134.",
     "fuente": {
       "$type": "fontFamily",
+      "$description": "Una sola tipografía, Lexend, en todo el vídeo.",
       "principal": {
         "$value": ["Lexend", "sans-serif"],
         "$description": "Tipografía principal para titulares, subtítulos y chips."
-      },
-      "redondeada": {
-        "$value": ["Outfit", "sans-serif"],
-        "$description": "Alternativa suave si hace falta contraste en una serie."
-      },
-      "redondeada-2": {
-        "$value": ["Plus Jakarta Sans", "sans-serif"],
-        "$description": "Segunda alternativa limpia."
       },
       "marca": {
         "$value": ["Lexend", "sans-serif"],

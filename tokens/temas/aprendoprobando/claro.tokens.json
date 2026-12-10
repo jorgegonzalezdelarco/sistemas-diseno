@@ -42,7 +42,7 @@
       "$value": { "colorSpace": "srgb", "components": [0.8863, 0.8667, 0.8275], "hex": "#e2ddd3" }
     },
     "input": {
-      "$value": { "colorSpace": "srgb", "components": [0.8353, 0.8118, 0.7647], "hex": "#d5cfc3" }
+      "$value": { "colorSpace": "srgb", "components": [0.5608, 0.5294, 0.4667], "hex": "#8f8777" }
     },
     "ring": { "$value": "{color.ambar}" },
     "papel": {
@@ -73,7 +73,7 @@
       "$description": "Caja amarilla del kit: MODIFICA TÚ."
     },
     "kit-modifica-borde": {
-      "$value": { "colorSpace": "srgb", "components": [0.851, 0.6431, 0.0157], "hex": "#d9a404" }
+      "$value": { "colorSpace": "srgb", "components": [0.6902, 0.502, 0.0], "hex": "#b08000" }
     },
     "kit-modifica-etiqueta": {
       "$value": { "colorSpace": "srgb", "components": [0.4784, 0.3569, 0], "hex": "#7a5b00" }
