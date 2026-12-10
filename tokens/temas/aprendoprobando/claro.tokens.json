@@ -68,6 +68,10 @@
       "$value": { "colorSpace": "srgb", "components": [0.5804, 0.3569, 0], "hex": "#945b00" },
       "$description": "Ámbar ocre oscurecido para texto y enlaces sobre fondo claro (contraste AA > 5:1)."
     },
+    "ambar-logo": {
+      "$value": { "colorSpace": "srgb", "components": [0.6902, 0.4353, 0.0], "hex": "#b06f00" },
+      "$description": "Dorado intermedio solo para la palabra «probando» del logo claro (texto grande, ≈3,7:1 sobre blanco). Para texto pequeño, usar ambar-texto."
+    },
     "kit-modifica-bg": {
       "$value": { "colorSpace": "srgb", "components": [0.9961, 0.9647, 0.8235], "hex": "#fef6d2" },
       "$description": "Caja amarilla del kit: MODIFICA TÚ."

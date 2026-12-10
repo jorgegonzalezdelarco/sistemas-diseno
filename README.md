@@ -15,7 +15,7 @@ Los colores usan los nombres de [shadcn/ui](https://ui.shadcn.com/) (`--primary`
 Instalación desde GitHub, con una versión fija:
 
 ```bash
-pnpm add github:jorgegonzalezdelarco/sistemas-diseno#v0.6.0
+pnpm add github:jorgegonzalezdelarco/sistemas-diseno#v0.6.1
 ```
 
 Temas: `vida-de-jorge`, `finanzas`, `descubre-y-listo` (solo claro, con `video.tokens.json`) y `aprendoprobando` (marca paraguas de educación y aprendizaje: modo claro Papel `#faf8f4` y oscuro `#101622`, azul marino `#162a45`, ámbar `#f2b134`, tipografía única Lexend, las 4 cajas funcionales del kit y `video.tokens.json`; muestra en `docs/muestras/aprendoprobando.html`). Propuestas para elegir: `docs/propuestas/` (diez direcciones) y `docs/derivados/` (tres mezclas por proyecto), que se generan con `npm run propuestas` y `npm run derivados`. Monetización con IA tiene un tema por marca.

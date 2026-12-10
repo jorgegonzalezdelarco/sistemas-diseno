@@ -63,6 +63,10 @@
     "ambar-texto": {
       "$value": { "colorSpace": "srgb", "components": [0.9686, 0.7647, 0.3608], "hex": "#f7c35c" }
     },
+    "ambar-logo": {
+      "$value": { "colorSpace": "srgb", "components": [0.949, 0.6941, 0.2039], "hex": "#f2b134" },
+      "$description": "«probando» del logo oscuro: el mismo ámbar de marca."
+    },
     "kit-modifica-bg": {
       "$value": { "colorSpace": "srgb", "components": [0.1686, 0.1373, 0.0392], "hex": "#2b230a" }
     },

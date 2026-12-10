@@ -50,7 +50,7 @@ Repo **público** con los sistemas de diseño de los proyectos personales de Jor
 
 - `vida-de-jorge` y `finanzas`: temas sacados de sus webs (07/11/2026), muestra en Figma pendiente de aprobar; las webs aún no importan el CSS (finanzas: `--tenue` oscuro `#848981`).
 - `monetizacion-con-ia/descubre-y-listo` (v0.4.0): solo claro, con creatividades en `video.tokens.json` y guion en `guion.json`; muestra con `node scripts/muestra-descubre-y-listo.mjs`; su web lo usa; sin Figma.
-- `monetizacion-con-ia/aprendoprobando` (v0.6.0): claro (Papel `#faf8f4`) y oscuro (`#101622`), marino `#162a45` + ámbar `#f2b134`/`#945b00` AA, Lexend en todo, 4 cajas semánticas del kit y `video.tokens.json`; muestra con `node scripts/muestra-aprendoprobando.mjs`.
+- `monetizacion-con-ia/aprendoprobando` (v0.6.1): claro (Papel `#faf8f4`) y oscuro (`#101622`), marino `#162a45` + ámbar `#f2b134`/`#945b00` AA, Lexend en todo, 4 cajas semánticas del kit y `video.tokens.json`; muestra con `node scripts/muestra-aprendoprobando.mjs`.
 
 ## Documentación
 

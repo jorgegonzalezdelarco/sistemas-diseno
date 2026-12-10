@@ -1,7 +1,7 @@
 {
   "$description": "Estilo de creatividades del tema aprendoprobando. Generado por scripts/construir.mjs desde tokens/: no editar a mano.",
   "tema": "aprendoprobando",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "estilo": {
     "display": "Lexend, sans-serif",
     "texto": "Lexend, sans-serif",
@@ -47,6 +47,7 @@
     "marino-fuerte": "#0f1e33",
     "ambar": "#f2b134",
     "ambar-texto": "#945b00",
+    "ambar-logo": "#b06f00",
     "kit-modifica-bg": "#fef6d2",
     "kit-modifica-borde": "#b08000",
     "kit-modifica-etiqueta": "#7a5b00",

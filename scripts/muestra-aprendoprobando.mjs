@@ -53,7 +53,7 @@ const renderTabla = (pares, mapa) =>
 
 const clavesColor = [
   "background", "card", "secondary", "border", "foreground", "muted-foreground",
-  "primary", "primary-fuerte", "ambar", "ambar-texto", "destructive",
+  "primary", "primary-fuerte", "ambar", "ambar-texto", "ambar-logo", "destructive",
   "kit-modifica-bg", "kit-prompt-bg", "kit-ejemplo-bg", "kit-revisa-bg",
 ];
 
@@ -151,10 +151,10 @@ td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--bor
     <h1 style="font-size: clamp(2rem, 4.5vw, 3rem)">aprendoprobando</h1>
     <p class="tenue justificado">Tech aprendizaje del futuro con aire editorial limpio y cercano: papel cálido (#faf8f4), azul marino (#162a45), ámbar (#f2b134 / #945b00 AA), modo oscuro (#101622) y tipografía única <strong>Lexend</strong> (web, logo en peso 700, Canva, prompts legibles y vídeo).</p>
     <div class="logo-grid">
-      <div class="logo-card" style="background:#faf8f4">${logoSvg("#162a45", "#f2b134", "#162a45", "#945b00")}<span class="valor">Logo claro · hueco 0.13 em · Lexend 700</span></div>
+      <div class="logo-card" style="background:#faf8f4">${logoSvg("#162a45", "#f2b134", "#162a45", "#b06f00")}<span class="valor">Logo claro · hueco 0.13 em · Lexend 700</span></div>
       <div class="logo-card" style="background:#101622;border-color:#2d3c54">${logoSvg("#f5f4f0", "#f2b134", "#f5f4f0", "#f2b134")}<span class="valor" style="color:#aeb8c7">Logo oscuro · hueco 0.13 em · Lexend 700</span></div>
     </div>
-    <p class="tenue justificado" style="margin-top:20px"><strong>Cuándo usar cada logo.</strong> Logo claro (marino y ámbar oscuro #945b00) sobre papel o blanco; logo oscuro (tinta y ámbar #f2b134) sobre #101622 o marino. Icono (libro blanco y chispa sobre marino): avatares, apps y redes. Favicon: la pestaña del navegador. Símbolo suelto: cuando el nombre ya aparece al lado. Espacio de seguridad: la altura de la «o» alrededor del logo. Tamaño mínimo: 120 px de ancho el logo completo y 24 px el icono. No se cambia el ámbar por otro tono ni se separa la chispa del libro.</p>
+    <p class="tenue justificado" style="margin-top:20px"><strong>Cuándo usar cada logo.</strong> Logo claro (marino y dorado #b06f00) sobre papel o blanco; logo oscuro (tinta y ámbar #f2b134) sobre #101622 o marino. Icono (libro blanco y chispa sobre marino): avatares, apps y redes. Favicon: la pestaña del navegador. Símbolo suelto: cuando el nombre ya aparece al lado. Espacio de seguridad: la altura de la «o» alrededor del logo. Tamaño mínimo: 120 px de ancho el logo completo y 24 px el icono. No se cambia el ámbar por otro tono ni se separa la chispa del libro.</p>
   </section>
 
   <section class="panel claro">
