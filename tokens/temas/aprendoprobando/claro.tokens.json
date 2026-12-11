@@ -44,7 +44,7 @@
     "input": {
       "$value": { "colorSpace": "srgb", "components": [0.5608, 0.5294, 0.4667], "hex": "#8f8777" }
     },
-    "ring": { "$value": "{color.ambar}" },
+    "ring": { "$value": "{color.ambar-texto}" },
     "papel": {
       "$value": { "colorSpace": "srgb", "components": [0.9804, 0.9725, 0.9569], "hex": "#faf8f4" },
       "$description": "Fondo editorial cálido de aprendoprobando."
